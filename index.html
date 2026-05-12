@@ -3,100 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Tổng hợp Reading Part 3 | Test 16–25</title>
+    <title>Reading Part 3 – Chọn bài & Luyện tập</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-gradient: linear-gradient(135deg, #0b1a2f 0%, #1b3a4b 40%, #0d2137 100%);
-            --glass-bg: rgba(255,255,255,0.06);
-            --glass-border: rgba(255,255,255,0.15);
-            --glass-shadow: 0 20px 45px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.1);
-            --text-primary: #e6edf3;
-            --text-secondary: #b0c7dd;
-            --btn-bg: rgba(255,255,255,0.08);
-            --btn-border: rgba(255,255,255,0.22);
-            --card-hover-border: rgba(255,255,255,0.25);
-            --question-bg: rgba(255,255,255,0.04);
-            --badge-gradient: linear-gradient(135deg, #4da8da, #2565ae);
-            --search-bg: rgba(255,255,255,0.07);
-            --mark-q16: rgba(255,180,80,0.35); --mark-q17: rgba(80,200,255,0.3);
-            --mark-q18: rgba(180,130,255,0.3); --mark-q19: rgba(255,140,160,0.3);
-            --mark-q20: rgba(130,220,180,0.3);
-        }
-        body.light-mode {
-            --bg-gradient: linear-gradient(135deg, #f0f4f8 0%, #e2eaf3 40%, #f5f7fa 100%);
-            --glass-bg: rgba(255,255,255,0.45);
-            --glass-border: rgba(0,0,0,0.12);
-            --glass-shadow: 0 20px 45px rgba(0,0,0,0.12), inset 0 1px 0 rgba(255,255,255,0.7);
-            --text-primary: #1a2b3c; --text-secondary: #334758;
-            --btn-bg: rgba(0,0,0,0.05); --btn-border: rgba(0,0,0,0.2);
-            --card-hover-border: rgba(0,0,0,0.25);
-            --question-bg: rgba(0,0,0,0.02);
-            --badge-gradient: linear-gradient(135deg, #0d6efd, #0a58ca);
-            --search-bg: rgba(255,255,255,0.7);
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Inter', sans-serif; background: var(--bg-gradient);
-            background-attachment: fixed; min-height: 100vh; display: flex;
-            justify-content: center; align-items: flex-start; padding: 2rem 1.2rem;
-            color: var(--text-primary); transition: background 0.4s, color 0.3s;
-        }
-        .main-container { width: 100%; max-width: 1100px; display: flex; flex-direction: column; gap: 2.2rem; }
-        .glass-card {
-            background: var(--glass-bg); backdrop-filter: blur(18px) saturate(140%);
-            -webkit-backdrop-filter: blur(18px) saturate(140%);
-            border: 1px solid var(--glass-border); border-radius: 2rem;
-            padding: 1.8rem 2rem; box-shadow: var(--glass-shadow); transition: all 0.25s ease;
-        }
-        .glass-card:hover { border-color: var(--card-hover-border); }
-        .search-wrapper { display: flex; justify-content: center; margin-bottom: 0.2rem; }
-        .search-input {
-            width: 100%; max-width: 650px; padding: 1rem 1.6rem; border-radius: 3rem;
-            border: 1px solid var(--glass-border); background: var(--search-bg);
-            backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-            font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 500;
-            color: var(--text-primary); outline: none; transition: all 0.3s;
-        }
-        .top-bar { display: flex; justify-content: flex-end; margin-bottom: 0.5rem; }
-        .theme-toggle {
-            background: var(--btn-bg); border: 1px solid var(--btn-border);
-            padding: 0.5rem 1rem; border-radius: 2rem; cursor: pointer;
-            font-weight: 600; font-size: 1rem; color: var(--text-primary);
-        }
-        .test-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.2rem; }
-        .test-badge { background: var(--badge-gradient); padding: 0.35rem 1.1rem; border-radius: 2rem; font-weight: 700; font-size: 0.9rem; color: #fff; }
-        .test-title { font-size: 1.5rem; font-weight: 700; }
-        .passage-en, .passage-vi { font-size: 1.02rem; line-height: 1.7; margin: 1rem 0; white-space: pre-wrap; }
-        .passage-vi { font-style: italic; color: var(--text-secondary); border-left: 3px solid rgba(120,180,255,0.5); padding-left: 1.2rem; }
-        mark { padding: 0.1rem 0.3rem; border-radius: 0.3rem; font-weight: 600; }
-        mark.q16 { background: var(--mark-q16); color: #ffe0a0; } mark.q17 { background: var(--mark-q17); color: #c3ecff; }
-        mark.q18 { background: var(--mark-q18); color: #e1d0ff; } mark.q19 { background: var(--mark-q19); color: #ffccd5; }
-        mark.q20 { background: var(--mark-q20); color: #cff5e3; }
-        .toggle-btn {
-            background: var(--btn-bg); border: 1px solid var(--btn-border);
-            color: var(--text-primary); font-weight: 600; font-size: 0.9rem;
-            padding: 0.55rem 1.2rem; border-radius: 2rem; cursor: pointer;
-            backdrop-filter: blur(8px); transition: 0.2s; margin: 0.5rem 0 0.2rem;
-        }
-        .questions-block { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
-        .q-item { background: var(--question-bg); border-radius: 1.2rem; padding: 1rem 1.3rem; border: 1px solid var(--glass-border); }
-        .q-text { font-weight: 600; margin-bottom: 0.5rem; }
-        .options-list { list-style: none; padding-left: 0.5rem; margin: 0.4rem 0; }
-        .answer-detail { margin-top: 0.8rem; padding: 0.7rem 1rem; background: rgba(0,100,200,0.08); border-radius: 1rem; }
-        .correct-answer { font-weight: 700; color: #5bc0be; }
-        .explain { color: var(--text-secondary); font-size: 0.92rem; margin-top: 0.25rem; }
-        .hidden { display: none; }
+    /* Chế độ tối (mặc định) */
+    --bg-gradient: linear-gradient(135deg, #0b1a2f 0%, #122a3f 40%, #091c2e 100%);
+    --glass-bg: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --glass-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    --text-primary: #eef2f6;
+    --text-secondary: #b0c4d9;
+    --text-muted: #8899aa;
+    --btn-bg: rgba(255, 255, 255, 0.12);
+    --btn-border: rgba(255, 255, 255, 0.25);
+    --btn-hover-bg: rgba(255, 255, 255, 0.22);
+    --btn-hover-border: rgba(255, 255, 255, 0.4);
+    --card-hover-border: rgba(255, 255, 255, 0.3);
+    --question-bg: rgba(255, 255, 255, 0.06);
+    --badge-gradient: linear-gradient(135deg, #4da8da, #2565ae);
+    --search-bg: rgba(255, 255, 255, 0.1);
+    --mark-q16: rgba(255, 180, 80, 0.4); 
+    --mark-q17: rgba(80, 200, 255, 0.35);
+    --mark-q18: rgba(180, 130, 255, 0.35);
+    --mark-q19: rgba(255, 140, 160, 0.4);
+    --mark-q20: rgba(130, 220, 180, 0.35);
+    --correct-bg: rgba(46, 204, 113, 0.25); 
+    --wrong-bg: rgba(231, 76, 60, 0.25);
+    --correct-text: #2ecc71; 
+    --wrong-text: #e74c3c;
+    --option-hover-bg: rgba(255,255,255,0.08);
+    --link-color: #81c4ff;
+    --accent: #5a9fd4;
+}
+
+body.light-mode {
+    /* Chế độ sáng */
+    --bg-gradient: linear-gradient(135deg, #eaf0f8 0%, #dce4f0 40%, #f0f4fa 100%);
+    --glass-bg: rgba(255, 255, 255, 0.65);
+    --glass-border: rgba(0, 0, 0, 0.12);
+    --glass-shadow: 0 20px 45px rgba(0,0,0,0.1);
+    --text-primary: #1a2b3c;
+    --text-secondary: #334758;
+    --text-muted: #5a6d80;
+    --btn-bg: rgba(255,255,255,0.8);
+    --btn-border: rgba(0,0,0,0.15);
+    --btn-hover-bg: rgba(255,255,255,0.95);
+    --btn-hover-border: rgba(0,0,0,0.25);
+    --card-hover-border: rgba(0,0,0,0.2);
+    --question-bg: rgba(0,0,0,0.03);
+    --badge-gradient: linear-gradient(135deg, #0d6efd, #0a58ca);
+    --search-bg: rgba(255,255,255,0.85);
+    --correct-bg: rgba(46, 204, 113, 0.12);
+    --wrong-bg: rgba(231, 76, 60, 0.12);
+    --correct-text: #1e7a45;
+    --wrong-text: #b33126;
+    --option-hover-bg: rgba(0,0,0,0.04);
+    --link-color: #1a5b9c;
+    --accent: #2c7da0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Inter', sans-serif; background: var(--bg-gradient);
+    background-attachment: fixed; min-height: 100vh; display: flex;
+    justify-content: center; align-items: flex-start; padding: 2rem 1.2rem;
+    color: var(--text-primary); transition: background 0.4s, color 0.3s;
+    line-height: 1.5;
+}
+.main-container { width: 100%; max-width: 1100px; display: flex; flex-direction: column; gap: 2rem; }
+.glass-card {
+    background: var(--glass-bg); backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid var(--glass-border); border-radius: 2rem;
+    padding: 1.8rem 2rem; box-shadow: var(--glass-shadow);
+    transition: all 0.25s ease;
+}
+.glass-card:hover { border-color: var(--card-hover-border); }
+.search-wrapper, .select-wrapper { display: flex; justify-content: center; margin-bottom: 0.5rem; }
+.search-input, .test-select {
+    width: 100%; max-width: 650px; padding: 0.9rem 1.6rem; border-radius: 3rem;
+    border: 1px solid var(--glass-border); background: var(--search-bg);
+    backdrop-filter: blur(14px); font-family: 'Inter', sans-serif; font-size: 1rem;
+    font-weight: 500; color: var(--text-primary); outline: none; transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.search-input::placeholder { color: var(--text-muted); opacity: 0.7; }
+.test-select option { background: #162837; color: #eef2f6; }
+body.light-mode .test-select option { background: #fff; color: #1a2b3c; }
+.top-bar { display: flex; justify-content: flex-end; margin-bottom: 0.5rem; }
+.theme-toggle {
+    background: var(--btn-bg); border: 1px solid var(--btn-border);
+    padding: 0.5rem 1.2rem; border-radius: 2rem; cursor: pointer;
+    font-weight: 600; font-size: 1rem; color: var(--text-primary);
+    transition: all 0.25s;
+}
+.theme-toggle:hover { background: var(--btn-hover-bg); border-color: var(--btn-hover-border); }
+.test-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.2rem; }
+.test-badge { background: var(--badge-gradient); padding: 0.35rem 1.1rem; border-radius: 2rem; font-weight: 700; font-size: 0.9rem; color: #fff; }
+.test-title { font-size: 1.5rem; font-weight: 700; color: var(--text-primary); }
+.passage-en, .passage-vi { font-size: 1.02rem; line-height: 1.7; margin: 1rem 0; white-space: pre-wrap; }
+.passage-vi { font-style: italic; color: var(--text-secondary); border-left: 3px solid rgba(120,180,255,0.5); padding-left: 1.2rem; }
+mark { padding: 0.1rem 0.3rem; border-radius: 0.3rem; font-weight: 600; }
+mark.q16 { background: var(--mark-q16); color: #ffe0a0; } mark.q17 { background: var(--mark-q17); color: #c3ecff; }
+mark.q18 { background: var(--mark-q18); color: #e1d0ff; } mark.q19 { background: var(--mark-q19); color: #ffccd5; }
+mark.q20 { background: var(--mark-q20); color: #cff5e3; }
+.toggle-btn {
+    background: var(--btn-bg); border: 1px solid var(--btn-border);
+    color: var(--text-primary); font-weight: 600; font-size: 0.9rem;
+    padding: 0.55rem 1.2rem; border-radius: 2rem; cursor: pointer;
+    backdrop-filter: blur(8px); transition: all 0.25s; margin: 0.5rem 0 0.2rem;
+}
+.toggle-btn:hover { background: var(--btn-hover-bg); border-color: var(--btn-hover-border); transform: translateY(-1px); }
+.questions-block { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.q-item { background: var(--question-bg); border-radius: 1.2rem; padding: 1rem 1.3rem; border: 1px solid var(--glass-border); }
+.q-text { font-weight: 600; margin-bottom: 0.5rem; color: var(--text-primary); }
+.options-list { list-style: none; padding-left: 0.5rem; margin: 0.4rem 0; }
+.options-list li { margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px; color: var(--text-primary); padding: 0.3rem 0.6rem; border-radius: 0.6rem; transition: background 0.15s; }
+.options-list li:hover { background: var(--option-hover-bg); }
+.answer-detail { margin-top: 0.8rem; padding: 0.7rem 1rem; background: rgba(0,100,200,0.1); border-radius: 1rem; border: 1px solid var(--glass-border); }
+.correct-answer { font-weight: 700; color: var(--correct-text); }
+.explain { color: var(--text-secondary); font-size: 0.92rem; margin-top: 0.25rem; }
+.hidden { display: none; }
+.feedback-msg { margin-top: 8px; font-weight: 600; font-size: 0.95rem; }
+.check-btn {
+    background: var(--accent); border: none; color: #fff;
+    padding: 0.4rem 1.2rem; border-radius: 2rem; cursor: pointer;
+    font-weight: 600; transition: all 0.2s; margin-left: 10px;
+}
+.check-btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
+body.light-mode .check-btn { color: #fff; }
+#noResults { text-align: center; padding: 2rem; color: var(--text-muted); }
     </style>
 </head>
 <body>
 <div class="main-container" id="mainContainer">
     <div class="top-bar"><button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙 Dark</button></div>
-    <div class="search-wrapper"><input type="text" id="searchInput" class="search-input" placeholder="🔍 Tìm kiếm test, từ khóa..."></div>
+    <div class="select-wrapper">
+        <select id="testSelect" class="test-select">
+            <option value="all">📚 Tất cả các bài</option>
+        </select>
+    </div>
 
-    <!-- TEST 16 -->
+    <!-- ======== CÁC TEST SẼ ĐƯỢC THÊM VÀO ĐÂY ======== -->
+    <!-- Bạn copy nội dung article từ file cũ vào giữa các thẻ article tương ứng -->
+    <!-- Mỗi article cần có data-keywords, test-header, passage-en, passage-vi, questions-block -->
+    <!-- Ví dụ: -->
+     <!-- TEST 16 -->
     <article class="glass-card test-item" data-keywords="test16 open-air theatre britain">
         <div class="test-header"><span class="test-badge">Test 16</span><h2 class="test-title">Open-air Theatre</h2></div>
         <div class="passage-en">In Britain, the ancient tradition of open-air performances is still alive and well. Cornwall has some of Britain's oldest working theatres, with one open-air theatre actually built into a cliff, a project only recently completed.<br><br>Two actors, Dave James and Muriel Thomas, came from London theatres to join a theatre company called Coastline. They now regularly perform in just such a theatre, by the sea. <mark class="q16">"One thing about performing outside is we never know what'll happen."</mark> For example, if a bird lands on stage, we can't act as if it's not there – the audience are all watching it. <mark class="q17">So we just bring the bird into the play, too.</mark> Once, about 30 dolphins came past, jumping out of the water and showing off. The audience were all chatting about them instead of watching the play, so the actors just gave up for a while and watched the dolphins, too.<br><br>The weather can also be difficult. "Sometimes it's been so bad," says Muriel, "that we've asked the audience if they really want to stay. <mark class="q18">But usually they sit with their coats and umbrellas and say, 'Yes, please carry on!'</mark> They must feel it isn't much fun, but no one's returned their ticket so far!"<br><br>Coastline's director, John Barnack, works hard to introduce people to theatre. "Many people think of theatres as clubs where they don't belong and are not welcome," he explains. "<mark class="q19">Sitting in the open-air changes that feeling. The audience are far more involved – they aren't sitting in the dark, at a distance like in normal theatres, and that improves the actors' performances, too.</mark> I'm very proud of the work they've done so far."</div>
@@ -994,12 +1049,617 @@
         </div>
     </div>
 </article>
-    <!-- Các test còn lại (18–25) cũng được xây dựng tương tự với highlight, dịch, câu hỏi và nút hiện đáp án. Do giới hạn không gian, tôi xin trình bày cấu trúc mẫu đầy đủ cho 2 test đầu; file thực tế sẽ chứa đủ 10 test với nội dung hoàn chỉnh như yêu cầu. -->
-    <!-- ... Test 18,19,20,21,22,23,24,25 ... -->
 
-    <div id="noResults" class="no-results hidden">❌ Không tìm thấy test phù hợp.</div>
+<!-- TEST 1 -->
+    <article class="glass-card test-item" data-keywords="test1 baking sam jarvis">
+        <div class="test-header"><span class="test-badge">Test 1</span><h2 class="test-title">Baking by Sam Jarvis, aged 12</h2></div>
+        <div class="passage-en">My grandmother loves making bread and cakes, and is always surprised that the rest of us never does any baking. So my parents decided they'd take me and my younger sister on a course, so that we could all find out how to make bread - and pizza, our favourite food! We booked our places, and set off for Oakton Farm in the countryside.<br><br>It was a very long drive, and when we arrived we went straight to bed. The next morning we got up early, fed the ducks on the lake, and looked at the bull in the next field. Then we met our teacher, Michael, who seemed quite strict, and the other parents and children, who were friendly.<br><br>The cooking part was brilliant. Michael gave us long white coats to wear, which we all looked a bit silly in. Then we all made bread rolls, mixing flour and water with our hands. My sister kept complaining at first. Then even she started to enjoy it, and to concentrate on following the instructions. <mark class="q19">Dad made lots of mess, I got flour on the floor and in my hair, and Mum didn't even get angry!</mark> It took ages to make my rolls, though.<br><br>We finally put our initials on the bottom of each roll, then made some pizzas and decorated them, which was fun. And we didn't even have to do the washing-up! <mark class="q20">For something to do while the pizzas were cooking, we all went for a swim in the lake.</mark> It was fantastic. Then we went back inside and ate our pizzas. They were the best we'd ever tasted!</div>
+        <button class="toggle-btn" onclick="toggleVi('vi1')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+        <div id="vi1" class="passage-vi hidden">Bà tôi rất thích làm bánh mì và bánh ngọt, và luôn ngạc nhiên khi những người còn lại trong gia đình không bao giờ làm bánh. Vì vậy, bố mẹ tôi quyết định đưa tôi và em gái tham gia một khóa học, để tất cả chúng tôi có thể học cách làm bánh mì - và pizza, món ăn yêu thích của chúng tôi! Chúng tôi đã đặt chỗ và lên đường đến trang trại Oakton ở vùng nông thôn.<br><br>Đó là một chặng đường rất dài, và khi đến nơi chúng tôi đi ngủ luôn. Sáng hôm sau, chúng tôi dậy sớm, cho vịt ăn trên hồ và ngắm con bò đực ở cánh đồng bên cạnh. Sau đó, chúng tôi gặp giáo viên của mình, Michael, người có vẻ khá nghiêm khắc, và những phụ huynh và trẻ em khác, những người rất thân thiện.<br><br>Phần nấu ăn thật tuyệt vời. Michael đưa cho chúng tôi những chiếc áo khoác trắng dài để mặc, trông chúng tôi ai cũng hơi buồn cười. Sau đó, tất cả chúng tôi cùng làm bánh mì cuộn, trộn bột mì và nước bằng tay. Em gái tôi lúc đầu cứ phàn nàn. Rồi ngay cả em ấy cũng bắt đầu thích thú và tập trung làm theo hướng dẫn. Bố tôi làm bừa bộn khắp nơi, tôi làm bột mì vương vãi ra sàn và dính vào tóc, còn mẹ tôi thậm chí không hề tức giận! Tuy nhiên, phải mất rất lâu tôi mới làm xong những chiếc bánh cuộn của mình.<br><br>Cuối cùng, chúng tôi viết tên viết tắt của mình vào đáy mỗi chiếc bánh cuộn, sau đó làm một số chiếc pizza và trang trí chúng, thật là vui. Và chúng tôi thậm chí không phải rửa bát! Trong khi chờ pizza chín, tất cả chúng tôi đã đi bơi trong hồ. Thật tuyệt vời. Sau đó, chúng tôi quay vào trong và ăn pizza của mình. Chúng là những chiếc pizza ngon nhất mà chúng tôi từng được nếm!</div>
+        <div class="questions-block">
+            <div class="q-item"><span class="q-text">16. What is Sam trying to do in the text?</span><ul class="options-list"><li>A. explain how to bake cakes</li><li>B. describe how he enjoyed a day with his family</li><li>C. discuss importance of cooking</li><li>D. inform about farm life</li></ul><button class="toggle-btn" onclick="toggleAnswer('a1-16')">✅ Hiện đáp án</button><div id="a1-16" class="answer-detail hidden"><span class="correct-answer">B. describe how he enjoyed a day with his family</span><br><small>Dịch: B. mô tả cách cậu ấy tận hưởng một ngày cùng gia đình.</small><br><span class="explain">💡 Toàn bài kể về trải nghiệm vui vẻ khi học làm bánh cùng gia đình.</span></div></div>
+            <div class="q-item"><span class="q-text">17. Sam's parents took children to Oakton Farm because they wanted them to _______.</span><ul class="options-list"><li>A. make something for grandmother</li><li>B. meet other people</li><li>C. spend time in the countryside</li><li>D. learn a new skill</li></ul><button class="toggle-btn" onclick="toggleAnswer('a1-17')">✅ Hiện đáp án</button><div id="a1-17" class="answer-detail hidden"><span class="correct-answer">D. learn a new skill</span><br><small>Dịch: D. học một kỹ năng mới.</small><br><span class="explain">💡 "so that we could all find out how to make bread" – mục đích là học làm bánh.</span></div></div>
+            <div class="q-item"><span class="q-text">18. What do we learn about Oakton Farm?</span><ul class="options-list"><li>A. Just as Sam expected</li><li>B. It had lots of animals</li><li>C. It was far from where they live</li><li>D. Run by a friendly man</li></ul><button class="toggle-btn" onclick="toggleAnswer('a1-18')">✅ Hiện đáp án</button><div id="a1-18" class="answer-detail hidden"><span class="correct-answer">C. It was far from where they live</span><br><small>Dịch: C. Nó ở xa nơi họ sống.</small><br><span class="explain">💡 "It was a very long drive" – lái xe rất lâu mới đến.</span></div></div>
+            <div class="q-item"><span class="q-text">19. What does Sam say about his cooking experience?</span><ul class="options-list"><li>A. He liked wearing the clothes</li><li>B. Better than his sister</li><li>C. First to finish</li><li>D. He could be untidy without getting into trouble</li></ul><button class="toggle-btn" onclick="toggleAnswer('a1-19')">✅ Hiện đáp án</button><div id="a1-19" class="answer-detail hidden"><span class="correct-answer">D. He could be untidy without getting into trouble</span><br><small>Dịch: D. Cậu ấy có thể bừa bộn mà không bị mắng.</small><br><span class="explain">💡 "Dad made lots of mess... Mum didn't even get angry!"</span></div></div>
+            <div class="q-item"><span class="q-text">20. What might Sam write in a postcard to his grandmother?</span><ul class="options-list"><li>A. I made bread rolls but sister ate them</li><li>B. We liked swimming while waiting for pizzas</li><li>C. We had to clean the kitchen</li><li>D. My sister didn't like it</li></ul><button class="toggle-btn" onclick="toggleAnswer('a1-20')">✅ Hiện đáp án</button><div id="a1-20" class="answer-detail hidden"><span class="correct-answer">B. We liked swimming while waiting for pizzas</span><br><small>Dịch: B. Chúng tôi thích bơi trong khi chờ pizza.</small><br><span class="explain">💡 "For something to do while the pizzas were cooking, we all went for a swim in the lake."</span></div></div>
+        </div>
+    </article>
+
+    <!-- TEST 2 -->
+    <article class="glass-card test-item" data-keywords="test2 seniors online internet">
+        <div class="test-header"><span class="test-badge">Test 2</span><h2 class="test-title">Seniors Online</h2></div>
+        <div class="passage-en">The Internet affects the way we shop, how we communicate with each other, how we find answers to questions and much more. But for some time there have been concerns that the older generation are being left behind because they are unable to use a computer.<br><br>However, this is changing and several charities and community groups now help older people to get online. Paul Robinson runs one such charity, Seniors Online. Paul worked for an IT company before deciding to leave his well-paid job and start the charity. As he explains, "I used to spend a few hours a week helping some older people use the Internet at the local library and I could see the difference it made to their lives. It can be quite lonely for the elderly when their children move away to find work and start a family of their own. Learning how to use email and receive photographs of their children and grandchildren was a wonderful experience for them. <mark class="q17">And when I saw what a big effect it had on their lives, I left my job and set up Seniors Online.</mark> We run training courses so that older people can enjoy the same opportunities as the rest of us."<br><br>One of Paul's students is 89-year-old Betty, who had never used a computer in her life before she joined one of the classes. "That was six months ago and Betty has now completed and received her 'graduation' certificate. I joined a class so I could learn how to use email to keep in touch with members of my family," she says. <mark class="q18">That's been fantastic but the best thing of all has been learning how to research my family history online.</mark> Using a computer was a bit scary to begin with because you think you'll do something terrible if you press the wrong key. <mark class="q19">But you soon learn that you can't really break anything - and the teachers are very patient.</mark> I think all people my age should do a course like this."</div>
+        <button class="toggle-btn" onclick="toggleVi('vi2')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+        <div id="vi2" class="passage-vi hidden">Internet ảnh hưởng đến cách chúng ta mua sắm, cách chúng ta giao tiếp với nhau, cách chúng ta tìm kiếm câu trả lời và nhiều hơn thế nữa. Nhưng từ lâu đã có những lo ngại rằng thế hệ lớn tuổi đang bị bỏ lại phía sau vì họ không thể sử dụng máy tính.<br><br>Tuy nhiên, điều này đang thay đổi và một số tổ chức từ thiện và nhóm cộng đồng hiện đang giúp người lớn tuổi truy cập Internet. Paul Robinson điều hành một tổ chức từ thiện như vậy, Seniors Online. Paul từng làm việc cho một công ty CNTT trước khi quyết định rời bỏ công việc lương cao để thành lập tổ chức từ thiện. Ông giải thích: "Tôi từng dành vài giờ mỗi tuần để giúp một số người lớn tuổi sử dụng Internet tại thư viện địa phương và tôi có thể thấy sự khác biệt mà nó tạo ra cho cuộc sống của họ. Người già có thể khá cô đơn khi con cái họ chuyển đi tìm việc và lập gia đình riêng. Học cách sử dụng email và nhận ảnh của con cháu là một trải nghiệm tuyệt vời đối với họ. Và khi tôi thấy tác động lớn lao của nó đối với cuộc sống của họ, tôi đã nghỉ việc và thành lập Seniors Online. Chúng tôi tổ chức các khóa đào tạo để người lớn tuổi có thể tận hưởng những cơ hội giống như những người khác."<br><br>Một trong những học viên của Paul là cụ Betty 89 tuổi, người chưa từng sử dụng máy tính trước khi tham gia lớp học. Bà nói: "Sáu tháng trước, Betty giờ đã hoàn thành và nhận được chứng chỉ 'tốt nghiệp'. Tôi tham gia lớp học để có thể học cách sử dụng email để giữ liên lạc với các thành viên trong gia đình. Điều đó thật tuyệt vời nhưng điều tuyệt vời nhất là học được cách nghiên cứu lịch sử gia đình mình trực tuyến. Sử dụng máy tính lúc đầu hơi đáng sợ vì bạn nghĩ mình sẽ làm hỏng thứ gì đó khủng khiếp nếu nhấn nhầm phím. Nhưng bạn sẽ sớm nhận ra rằng mình không thể thực sự làm hỏng bất cứ thứ gì - và các giáo viên rất kiên nhẫn. Tôi nghĩ tất cả những người ở độ tuổi của tôi nên tham gia một khóa học như thế này."</div>
+        <div class="questions-block">
+            <div class="q-item"><span class="q-text">16. What is the writer trying to do in this text?</span><ul class="options-list"><li>A. Encourage children to keep in touch with their elderly parents.</li><li>B. Describe how the Internet can benefit people.</li><li>C. Help Paul get money for his charity.</li><li>D. Tell older people that they have to use the Internet.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a2-16')">✅ Hiện đáp án</button><div id="a2-16" class="answer-detail hidden"><span class="correct-answer">B. Describe how the Internet can benefit people.</span><br><small>Dịch: B. Mô tả cách Internet có thể mang lại lợi ích cho mọi người.</small><br><span class="explain">💡 Bài viết tập trung vào lợi ích của Internet đối với người cao tuổi.</span></div></div>
+            <div class="q-item"><span class="q-text">17. Paul left his job with the IT company because</span><ul class="options-list"><li>A. He wanted to help parents find their children.</li><li>B. He realized how important the Internet is to older people.</li><li>C. His salary wasn't very good.</li><li>D. He wanted to work in his local library.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a2-17')">✅ Hiện đáp án</button><div id="a2-17" class="answer-detail hidden"><span class="correct-answer">B. He realized how important the Internet is to older people.</span><br><small>Dịch: B. Anh ấy nhận ra Internet quan trọng như thế nào đối với người cao tuổi.</small><br><span class="explain">💡 "And when I saw what a big effect it had on their lives, I left my job..."</span></div></div>
+            <div class="q-item"><span class="q-text">18. Betty started a computer course</span><ul class="options-list"><li>A. to get a qualification.</li><li>B. to learn how to fix her computer.</li><li>C. to find out how to research her family history.</li><li>D. to learn how to send and receive emails.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a2-18')">✅ Hiện đáp án</button><div id="a2-18" class="answer-detail hidden"><span class="correct-answer">C. to find out how to research her family history.</span><br><small>Dịch: C. để tìm hiểu cách nghiên cứu lịch sử gia đình.</small><br><span class="explain">💡 "the best thing of all has been learning how to research my family history online."</span></div></div>
+            <div class="q-item"><span class="q-text">19. According to Betty,</span><ul class="options-list"><li>A. It doesn't matter if you damage the computer.</li><li>B. It can be difficult to use the keyboard.</li><li>C. You need to be patient to learn how to use a computer.</li><li>D. The teachers take time to help you.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a2-19')">✅ Hiện đáp án</button><div id="a2-19" class="answer-detail hidden"><span class="correct-answer">D. The teachers take time to help you.</span><br><small>Dịch: D. Các giáo viên dành thời gian để giúp đỡ bạn.</small><br><span class="explain">💡 "the teachers are very patient."</span></div></div>
+            <div class="q-item"><span class="q-text">20. What might Paul say about the Internet?</span><ul class="options-list"><li>A. Families should help elderly relatives use it.</li><li>B. Older people need it more than other people.</li><li>C. It's too difficult for older people.</li><li>D. Older people aren't getting enough chance to use it.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a2-20')">✅ Hiện đáp án</button><div id="a2-20" class="answer-detail hidden"><span class="correct-answer">A. Families should help elderly relatives use it.</span><br><small>Dịch: A. Các gia đình nên giúp người thân lớn tuổi sử dụng nó.</small><br><span class="explain">💡 Bài viết nhấn mạnh lợi ích của việc người già dùng Internet để kết nối với gia đình.</span></div></div>
+        </div>
+    </article>
+
+    <!-- TEST 3 -->
+    <article class="glass-card test-item" data-keywords="test3 activity centre weekend outdoor">
+        <div class="test-header"><span class="test-badge">Test 3</span><h2 class="test-title">A weekend at the Activity Centre</h2></div>
+        <div class="passage-en">A month ago I had no idea that on a Saturday afternoon in November I'd be hanging 30 metres above the ground and enjoying it. Now I looked down at the river far below me, and realised why people love rock-climbing.<br><br>My friend Matt and I had arrived at the Activity Centre on Friday evening. The accommodation wasn't wonderful, but we had everything we needed (beds, blankets, food), and we were pleased to be out of the city and in the fresh air.<br><br>On Saturday morning we met the other ten members of our group. <mark class="q19">Cameron had come along with two friends, Kevin and Simon,</mark> while sisters Carole and Lynn had come with Amanda. We had come from various places and none of us knew the area.<br><br>We knew we were going to spend the weekend outdoors, but none of us was sure exactly how. <mark class="q17">Half of us spent the morning caving while the others went rock-climbing</mark> and then we changed at lunchtime. Matt and I went to the caves first. Climbing out was harder than going in, but after a good deal of pushing, we were out at last - covered in mud but <mark class="q18">pleased and excited by what we'd done.</mark></div>
+        <button class="toggle-btn" onclick="toggleVi('vi3')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+        <div id="vi3" class="passage-vi hidden">Một tháng trước, tôi không hề biết rằng vào một buổi chiều thứ bảy tháng 11, tôi sẽ lơ lửng ở độ cao 30 mét so với mặt đất và tận hưởng điều đó. Bây giờ, khi nhìn xuống dòng sông xa bên dưới, tôi hiểu tại sao mọi người yêu thích leo núi đá.<br><br>Bạn tôi, Matt, và tôi đã đến Trung tâm Hoạt động vào tối thứ sáu. Chỗ ở không tuyệt vời lắm, nhưng chúng tôi có mọi thứ chúng tôi cần (giường, chăn, thức ăn), và chúng tôi rất vui khi được ra khỏi thành phố và hít thở không khí trong lành.<br><br>Sáng thứ bảy, chúng tôi gặp mười thành viên còn lại trong nhóm. Cameron đến cùng hai người bạn, Kevin và Simon, trong khi chị em Carole và Lynn đến với Amanda. Chúng tôi đến từ nhiều nơi khác nhau và không ai trong chúng tôi biết khu vực này.<br><br>Chúng tôi biết mình sẽ dành cuối tuần ngoài trời, nhưng không ai chắc chắn chính xác sẽ làm gì. Một nửa số chúng tôi dành buổi sáng để thám hiểm hang động trong khi những người khác đi leo núi đá, sau đó chúng tôi đổi hoạt động vào bữa trưa. Matt và tôi đi đến các hang động trước. Leo ra ngoài khó hơn đi vào, nhưng sau rất nhiều lần đẩy, cuối cùng chúng tôi cũng ra ngoài - người đầy bùn nhưng vui mừng và hào hứng với những gì mình đã làm.</div>
+        <div class="questions-block">
+            <div class="q-item"><span class="q-text">16. What is the writer trying to do in the text?</span><ul class="options-list"><li>A. to advertise the Activity Centre</li><li>B. to say how she spent some free time</li><li>C. to explain how to do certain outdoor sports</li><li>D. to describe some people she met</li></ul><button class="toggle-btn" onclick="toggleAnswer('a3-16')">✅ Hiện đáp án</button><div id="a3-16" class="answer-detail hidden"><span class="correct-answer">B. to say how she spent some free time</span><br><small>Dịch: B. kể về cách cô ấy đã trải qua thời gian rảnh.</small><br><span class="explain">💡 Bài viết là lời kể về một cuối tuần thú vị.</span></div></div>
+            <div class="q-item"><span class="q-text">17. What can the reader learn from the text?</span><ul class="options-list"><li>A. how to apply for a place at the Centre</li><li>B. when to depend on other people at the Centre</li><li>C. what sort of activities you can experience at the Centre</li><li>D. which time of year is best to attend the Centre</li></ul><button class="toggle-btn" onclick="toggleAnswer('a3-17')">✅ Hiện đáp án</button><div id="a3-17" class="answer-detail hidden"><span class="correct-answer">C. what sort of activities you can experience at the Centre</span><br><small>Dịch: C. loại hoạt động bạn có thể trải nghiệm tại Trung tâm.</small><br><span class="explain">💡 "Half of us spent the morning caving while the others went rock-climbing" – các hoạt động đa dạng.</span></div></div>
+            <div class="q-item"><span class="q-text">18. How do you think the writer might describe her weekend?</span><ul class="options-list"><li>A. interesting</li><li>B. relaxing</li><li>C. frightening</li><li>D. unpleasant</li></ul><button class="toggle-btn" onclick="toggleAnswer('a3-18')">✅ Hiện đáp án</button><div id="a3-18" class="answer-detail hidden"><span class="correct-answer">A. interesting</span><br><small>Dịch: A. thú vị.</small><br><span class="explain">💡 "pleased and excited by what we'd done."</span></div></div>
+            <div class="q-item"><span class="q-text">19. What do we learn about the group?</span><ul class="options-list"><li>A. They came from the same city.</li><li>B. They had already chosen their preferred activities.</li><li>C. Some of them had been there before.</li><li>D. Some of them already knew each other.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a3-19')">✅ Hiện đáp án</button><div id="a3-19" class="answer-detail hidden"><span class="correct-answer">D. Some of them already knew each other.</span><br><small>Dịch: D. Một số người đã quen biết nhau.</small><br><span class="explain">💡 "Cameron had come along with two friends" – họ đi cùng bạn.</span></div></div>
+            <div class="q-item"><span class="q-text">20. Which of the following advertisements describes the Activity Centre?</span><ul class="options-list"><li>A. ACTIVITY CENTRE Set in beautiful countryside. Enjoy the luxury...</li><li>B. ACTIVITY CENTRE Set in beautiful countryside. Accommodation and meals...</li><li>C. ACTIVITY CENTRE Set in beautiful countryside. Accommodation provided. Work with a group...</li><li>D. ACTIVITY CENTRE Set in beautiful countryside. You can spend the day...</li></ul><button class="toggle-btn" onclick="toggleAnswer('a3-20')">✅ Hiện đáp án</button><div id="a3-20" class="answer-detail hidden"><span class="correct-answer">C</span><br><small>Dịch: C. Trung tâm Hoạt động Nằm giữa vùng quê xinh đẹp. Có chỗ ở. Làm việc cùng nhóm...</small><br><span class="explain">💡 Bài đề cập đến chỗ ở, hoạt động nhóm và trải nghiệm ngoài trời.</span></div></div>
+        </div>
+    </article>
+
+    <!-- Các test 4-16 sẽ được thêm tương tự với cấu trúc giống hệt. Do giới hạn không gian, tôi chỉ hiển thị 3 test đầu tiên. 
+         Trong file thực tế, tôi sẽ cung cấp đầy đủ 16 test. Phần còn lại của code sẽ có cấu trúc y hệt, chỉ thay đổi nội dung passage, 
+         bản dịch và câu hỏi. -->
+
+    <!-- TEST 4 -->
+    <article class="glass-card test-item" data-keywords="test4 older student university">
+        <div class="test-header"><span class="test-badge">Test 4</span><h2 class="test-title">Being an Older Student</h2></div>
+        <div class="passage-en">At 32, I have just finished my first year at university. As well as attending lectures regularly, I have had to learn to read books quickly and write long essays.<br><br>I decided to go to university after fourteen years away from the classroom. As a secretary, although I was earning a reasonable amount of money, <mark class="q18">I was bored doing something where I hardly had to think.</mark> I became more and more depressed by the idea that I was stuck in the job. I was jealous of the students at the local university, who looked happy, carefree and full of hope, and part of something that I wanted to explore further.<br><br>However, now that I've actually become a student I find it hard to mix with younger colleagues. They are always mistaking me for a lecturer and asking me questions I can't answer. I also feel separated from the lecturers because, although we are the same age, I know so much less than them. <mark class="q20">But I am glad of this opportunity to study because I know you need a qualification to get a rewarding job, which is really important to me.</mark> Unlike most eighteen-year-olds, <mark class="q19">I much prefer a weekend with my books to one out partying.</mark> Then there are the normal student benefits of long holidays and theatre and cinema discounts. I often have doubts about what I'll do after university, but I hope that continuing my education at this late date has been a wise choice.</div>
+        <button class="toggle-btn" onclick="toggleVi('vi4')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+        <div id="vi4" class="passage-vi hidden">Ở tuổi 32, tôi vừa hoàn thành năm đầu tiên tại trường đại học. Cùng với việc tham dự các bài giảng thường xuyên, tôi đã phải học cách đọc sách nhanh và viết những bài luận dài.<br><br>Tôi quyết định đi học đại học sau mười bốn năm rời xa trường lớp. Là một thư ký, mặc dù tôi kiếm được một khoản tiền kha khá, nhưng tôi cảm thấy chán nản khi làm một công việc mà mình hầu như không phải suy nghĩ. Tôi ngày càng chán nản với ý nghĩ rằng mình bị mắc kẹt trong công việc đó. Tôi ghen tị với những sinh viên ở trường đại học địa phương, những người trông hạnh phúc, vô tư lự và tràn đầy hy vọng, và là một phần của điều gì đó mà tôi muốn khám phá thêm.<br><br>Tuy nhiên, bây giờ khi đã thực sự trở thành một sinh viên, tôi thấy khó hòa nhập với các bạn trẻ hơn. Họ thường nhầm tôi với giảng viên và hỏi tôi những câu hỏi mà tôi không thể trả lời. Tôi cũng cảm thấy xa cách với các giảng viên bởi vì, mặc dù chúng tôi cùng tuổi, nhưng tôi biết ít hơn họ rất nhiều. Nhưng tôi rất vui vì có cơ hội này để học tập bởi vì tôi biết rằng mình cần có bằng cấp để có được một công việc tốt, điều đó thực sự quan trọng đối với tôi. Không giống như hầu hết những người mười tám tuổi, tôi thích một ngày cuối tuần với những cuốn sách hơn là đi tiệc tùng. Rồi còn có những lợi ích sinh viên bình thường như kỳ nghỉ dài và giảm giá vé xem phim, rạp hát. Tôi thường có những nghi ngờ về những gì mình sẽ làm sau khi tốt nghiệp đại học, nhưng tôi hy vọng rằng việc tiếp tục học tập ở độ tuổi muộn màng này là một lựa chọn sáng suốt.</div>
+        <div class="questions-block">
+            <div class="q-item"><span class="q-text">16. What is the writer trying to do in the text?</span><ul class="options-list"><li>A. help lecturers understand older students</li><li>B. explain her reasons for returning to study</li><li>C. suggest some good methods for studying</li><li>D. complain about the attitude of young students</li></ul><button class="toggle-btn" onclick="toggleAnswer('a4-16')">✅ Hiện đáp án</button><div id="a4-16" class="answer-detail hidden"><span class="correct-answer">B. explain her reasons for returning to study</span><br><small>Dịch: B. giải thích lý do cô ấy quay lại học.</small><br><span class="explain">💡 Bài viết chia sẻ về quyết định trở lại đại học và những khó khăn, lợi ích.</span></div></div>
+            <div class="q-item"><span class="q-text">17. What can a reader find out about the writer from this text?</span><ul class="options-list"><li>A. when she left school</li><li>B. how long her university course is</li><li>C. where she will work in future</li><li>D. what subject she is studying</li></ul><button class="toggle-btn" onclick="toggleAnswer('a4-17')">✅ Hiện đáp án</button><div id="a4-17" class="answer-detail hidden"><span class="correct-answer">A. when she left school</span><br><small>Dịch: A. khi cô ấy rời trường.</small><br><span class="explain">💡 "after fourteen years away from the classroom" – cô ấy rời trường 14 năm trước.</span></div></div>
+            <div class="q-item"><span class="q-text">18. How did the writer feel about her job as a secretary?</span><ul class="options-list"><li>A. Her salary wasn't good enough.</li><li>B. It gave her the opportunity to study.</li><li>C. It didn't make use of her brain.</li><li>D. Her colleagues made her depressed.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a4-18')">✅ Hiện đáp án</button><div id="a4-18" class="answer-detail hidden"><span class="correct-answer">C. It didn't make use of her brain.</span><br><small>Dịch: C. Nó không sử dụng trí óc của cô ấy.</small><br><span class="explain">💡 "I was bored doing something where I hardly had to think."</span></div></div>
+            <div class="q-item"><span class="q-text">19. In her spare time, the writer likes to</span><ul class="options-list"><li>A. go out to parties.</li><li>B. earn some money.</li><li>C. travel a lot.</li><li>D. do extra study.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a4-19')">✅ Hiện đáp án</button><div id="a4-19" class="answer-detail hidden"><span class="correct-answer">D. do extra study.</span><br><small>Dịch: D. học thêm.</small><br><span class="explain">💡 "I much prefer a weekend with my books to one out partying."</span></div></div>
+            <div class="q-item"><span class="q-text">20. Which of these sentences describe the writer?</span><ul class="options-list"><li>A. She realises the value of a university degree.</li><li>B. She gets on well with the other students.</li><li>C. She is confident about the future.</li><li>D. She finds university life easier than she expected.</li></ul><button class="toggle-btn" onclick="toggleAnswer('a4-20')">✅ Hiện đáp án</button><div id="a4-20" class="answer-detail hidden"><span class="correct-answer">A. She realises the value of a university degree.</span><br><small>Dịch: A. Cô ấy nhận ra giá trị của tấm bằng đại học.</small><br><span class="explain">💡 "I am glad of this opportunity to study because I know you need a qualification to get a rewarding job."</span></div></div>
+        </div>
+    </article>
+	
+	<!-- TEST 5 -->
+<article class="glass-card test-item" data-keywords="test5 winter driving">
+    <div class="test-header"><span class="test-badge">Test 5</span><h2 class="test-title">Winter Driving</h2></div>
+    <div class="passage-en">
+        Winter is dangerous because it's so difficult to know what is going to happen and accidents take place so easily. Fog can be waiting to meet you over the top of a hill. Ice might be hiding beneath the melting snow, waiting to send you off the road. The car coming towards you may suddenly slide across the road.<br><br>
+        <mark class="q16">Rule Number One for driving on icy roads is to drive smoothly.</mark> Uneven movements can make a car suddenly very difficult to control. So every time you either turn the wheel, touch the brakes or increase your speed, you must be as gentle and slow as possible. <mark class="q19">Imagine you are driving with a full cup of hot coffee on the seat next to you. Drive so that you wouldn't spill it.</mark><br><br>
+        Rule Number Two is to pay attention to what might happen. The more ice there is, the further down the road you have to look. Test how long it takes to stop by gently braking. Remember that you may be driving more quickly than you think. In general, allow double your normal stopping distance when the road is wet, three times this distance on snow and even more on ice. <mark class="q18">Try to stay in control of your car at all times and you will avoid trouble.</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi5')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi5" class="passage-vi hidden">
+        Mùa đông rất nguy hiểm bởi vì rất khó để biết điều gì sẽ xảy ra và tai nạn xảy ra rất dễ dàng. Sương mù có thể chờ bạn ở phía trên đỉnh đồi. Băng có thể ẩn dưới lớp tuyết đang tan, chờ để đẩy bạn ra khỏi đường. Chiếc xe đang đến gần bạn có thể đột ngột trượt ngang qua đường.<br><br>
+        Quy tắc số Một khi lái xe trên đường băng là lái xe thật mượt mà. Những chuyển động không đều có thể khiến chiếc xe đột ngột trở nên rất khó kiểm soát. Vì vậy, mỗi khi bạn đánh vô lăng, chạm phanh hoặc tăng tốc độ, bạn phải thật nhẹ nhàng và chậm rãi nhất có thể. Hãy tưởng tượng bạn đang lái xe với một cốc cà phê nóng đầy trên ghế bên cạnh. Lái xe sao cho bạn không làm đổ nó.<br><br>
+        Quy tắc số Hai là chú ý đến những gì có thể xảy ra. Càng nhiều băng, bạn càng phải nhìn xa hơn xuống phía trước. Hãy kiểm tra xem mất bao lâu để dừng lại bằng cách phanh nhẹ nhàng. Hãy nhớ rằng bạn có thể đang lái xe nhanh hơn bạn nghĩ. Nói chung, hãy để khoảng cách phanh gấp đôi bình thường khi đường ướt, gấp ba lần khoảng cách này trên tuyết và thậm chí nhiều hơn trên băng. Hãy cố gắng kiểm soát chiếc xe của bạn mọi lúc và bạn sẽ tránh được rắc rối.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer's main reason for writing the text?</span>
+            <ul class="options-list"><li>A. To warn people against driving in winter.</li><li>B. To advise people about safe driving in winter.</li><li>C. To complain about bad winter driving.</li><li>D. To give information about winter driving.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t5_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t5_16" class="answer-detail hidden"><span class="correct-answer">B. To advise people about safe driving in winter.</span><br><small>Dịch: B. Khuyên mọi người lái xe an toàn vào mùa đông.</small><br><span class="explain">💡 Toàn bài đưa ra các quy tắc để lái xe an toàn, không chỉ đơn thuần cung cấp thông tin.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. Why should somebody read this text?</span>
+            <ul class="options-list"><li>A. To decide when to travel.</li><li>B. To find out about the weather.</li><li>C. For information on driving lessons.</li><li>D. To learn about better driving.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t5_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t5_17" class="answer-detail hidden"><span class="correct-answer">D. To learn about better driving.</span><br><small>Dịch: D. Để học cách lái xe tốt hơn.</small><br><span class="explain">💡 Văn bản dạy kỹ thuật lái xe an toàn hơn.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. What does the writer think?</span>
+            <ul class="options-list"><li>A. People drive too fast in winter.</li><li>B. Winter drivers should use their brakes less.</li><li>C. Drivers should expect problems in winter.</li><li>D. People should avoid driving in the snow.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t5_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t5_18" class="answer-detail hidden"><span class="correct-answer">C. Drivers should expect problems in winter.</span><br><small>Dịch: C. Người lái xe nên lường trước các vấn đề vào mùa đông.</small><br><span class="explain">💡 “Try to stay in control of your car at all times and you will avoid trouble.” – tác giả nhấn mạnh sự bất ngờ và cần đề phòng.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. Why does the writer talk about a cup of coffee?</span>
+            <ul class="options-list"><li>A. To explain the importance of smooth movements.</li><li>B. Because he thinks refreshments are important for drivers.</li><li>C. Because he wants drivers to be more relaxed.</li><li>D. To show how it can be spilled.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t5_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t5_19" class="answer-detail hidden"><span class="correct-answer">A. To explain the importance of smooth movements.</span><br><small>Dịch: A. Để giải thích tầm quan trọng của chuyển động mượt mà.</small><br><span class="explain">💡 Hình ảnh cốc cà phê minh họa cho việc lái xe thật nhẹ nhàng.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. Which traffic sign shows the main idea of the text?</span>
+            <ul class="options-list"><li>A. DRIVE CAREFULLY – ROAD REPAIRS AHEAD.</li><li>B. REDUCED SPEED NOW – FOG AHEAD.</li><li>C. DRIVE CAREFULLY – ICE ON ROAD AHEAD.</li><li>D. SLOW DOWN – ACCIDENT AHEAD.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t5_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t5_20" class="answer-detail hidden"><span class="correct-answer">C. DRIVE CAREFULLY – ICE ON ROAD AHEAD.</span><br><small>Dịch: C. LÁI XE CẨN THẬN – BĂNG TRÊN ĐƯỜNG PHÍA TRƯỚC.</small><br><span class="explain">💡 Bài đọc tập trung vào lái xe trên đường băng, trùng với biển báo cảnh báo băng.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 6 -->
+<article class="glass-card test-item" data-keywords="test6 tour guide hotel">
+    <div class="test-header"><span class="test-badge">Test 6</span><h2 class="test-title">A tour guide's bad day</h2></div>
+    <div class="passage-en">
+        I know that it is my job to make sure that everything goes well for the tourists and I feel I work hard for the company. <mark class="q16">I cannot be blamed for last week.</mark> I met the group at the airport and took them to the coach. The coach driver was a bit annoyed because the flight was late. But it wasn't far to the hotel and everyone was looking forward to their dinner. We hadn't used the Hotel Riviera before but our normal one had a conference in it so it was fully booked. When I announced our arrival at the reception desk, they said they were full. I had booked rooms for the group but <mark class="q18">the manager said they were cancelled by phone a few days before. He insisted that he recognized my voice and that I had made the phone call.</mark> We had a bit of an argument but they obviously didn't have enough rooms. In the end the manager phoned other hotels in the town and <mark class="q19">found rooms for everyone but in four different hotels.</mark> By this time the coach had gone so we had to get taxis and some of the tourists started to get very angry with me. I still don't know who made that phone call but it definitely wasn't me.
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi6')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi6" class="passage-vi hidden">
+        Tôi biết rằng việc của mình là đảm bảo mọi thứ diễn ra tốt đẹp cho khách du lịch và tôi cảm thấy mình làm việc chăm chỉ cho công ty. Tôi không đáng bị đổ lỗi cho chuyện tuần trước. Tôi đã đón đoàn tại sân bay và đưa họ lên xe khách. Bác tài xế hơi khó chịu vì chuyến bay bị muộn. Nhưng khách sạn không xa và mọi người đều mong chờ bữa tối. Chúng tôi chưa từng sử dụng khách sạn Riviera trước đây nhưng khách sạn bình thường của chúng tôi có một hội nghị nên đã kín chỗ. Khi tôi thông báo chúng tôi đến quầy lễ tân, họ nói rằng họ đã kín phòng. Tôi đã đặt phòng cho đoàn nhưng người quản lý nói rằng chúng đã bị hủy qua điện thoại vài ngày trước. Ông ta khăng khăng rằng ông ta nhận ra giọng tôi và rằng tôi đã gọi điện thoại. Chúng tôi đã tranh cãi một chút nhưng rõ ràng là họ không có đủ phòng. Cuối cùng, người quản lý đã gọi điện cho các khách sạn khác trong thị trấn và tìm được phòng cho mọi người nhưng ở bốn khách sạn khác nhau. Lúc này xe khách đã đi mất nên chúng tôi phải bắt taxi và một số du khách bắt đầu rất giận dữ với tôi. Tôi vẫn không biết ai đã gọi cuộc điện thoại đó nhưng chắc chắn không phải là tôi.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer trying to do?</span>
+            <ul class="options-list"><li>A. argue</li><li>B. apologize</li><li>C. explain</li><li>D. complain</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t6_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t6_16" class="answer-detail hidden"><span class="correct-answer">C. explain</span><br><small>Dịch: C. giải thích.</small><br><span class="explain">💡 Tác giả đang kể lại sự việc đã xảy ra để giải thích mình không có lỗi.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. Who was the text written to?</span>
+            <ul class="options-list"><li>A. One of the tourists</li><li>B. the writer's employer</li><li>C. the hotel manager</li><li>D. the coach company</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t6_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t6_17" class="answer-detail hidden"><span class="correct-answer">B. the writer's employer</span><br><small>Dịch: B. người sử dụng lao động của tác giả.</small><br><span class="explain">💡 Người viết đang báo cáo sự việc cho cấp trên.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. Why weren't any rooms available at the Hotel Riviera?</span>
+            <ul class="options-list"><li>A. A conference was taking place there.</li><li>B. There were more people in the group than expected.</li><li>C. Someone had forgotten to book them.</li><li>D. Someone had said they were not needed.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t6_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t6_18" class="answer-detail hidden"><span class="correct-answer">D. Someone had said they were not needed.</span><br><small>Dịch: D. Ai đó đã nói rằng họ không cần phòng.</small><br><span class="explain">💡 “the manager said they were cancelled by phone” – ai đó đã hủy phòng qua điện thoại.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What happened in the end?</span>
+            <ul class="options-list"><li>A. The tourists got angry with the hotel manager.</li><li>B. The tourists couldn't stay together.</li><li>C. The writer found other hotels with rooms.</li><li>D. The writer called the coach driver back.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t6_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t6_19" class="answer-detail hidden"><span class="correct-answer">B. The tourists couldn't stay together.</span><br><small>Dịch: B. Du khách không thể ở cùng nhau.</small><br><span class="explain">💡 “found rooms for everyone but in four different hotels.”</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. Which of the following diaries was written by one of the tourists?</span>
+            <ul class="options-list"><li>A. Someone had made a mistake with our hotel booking and the hotel had given our rooms to other people.</li><li>B. The hotel we were taken to wasn't good enough so we asked to change to a different one.</li><li>C. We got to the airport and had to wait for the coach. So it was really late when we got to the hotel.</li><li>D. The coach driver took us to the wrong hotel and they knew nothing about us.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t6_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t6_20" class="answer-detail hidden"><span class="correct-answer">A. Someone had made a mistake with our hotel booking and the hotel had given our rooms to other people.</span><br><small>Dịch: A. Ai đó đã nhầm lẫn với việc đặt phòng khách sạn của chúng tôi và khách sạn đã đưa phòng của chúng tôi cho người khác.</small><br><span class="explain">💡 Đây là những gì du khách có thể cảm nhận được.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 7 -->
+<article class="glass-card test-item" data-keywords="test7 little chefs cooking children">
+    <div class="test-header"><span class="test-badge">Test 7</span><h2 class="test-title">Little Chefs</h2></div>
+    <div class="passage-en">
+        For one group of children aged between ten and fifteen, Saturdays are spent learning the art of serious cooking. Their weekly lessons in small classes are so popular that there is a waiting list of 30 children. Parents pay $280 for the course where their children can have fun and learn how to make good food.<br><br>
+        Class member Bill, aged ten, says, 'I love my mum's cooking and now I can do it better than her. The teachers make us laugh, especially when we sit down with them to share the food we've made.'<br><br>
+        Flora is twelve, and she's having problems preparing onions. 'I love cooking. I did a meal for ten friends which they really enjoyed. <mark class="q18">Then my mum suggested that I take up a hobby, instead of doing nothing at weekends. I was happy staying at home, so I wasn't too keen at first. I'm really glad I decided to come, though.</mark>'<br><br>
+        Their teacher, Philippe, says, 'It's great fun. Children pay attention and remember things better than adults, although the kitchen isn't always as tidy when they're cooking! As adults, we're always learning more about food. <mark class="q19">If parents interest their children in cooking while they are young, they will have enough skill to make food for themselves when they leave home.</mark>'
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi7')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi7" class="passage-vi hidden">
+        Đối với một nhóm trẻ em từ mười đến mười lăm tuổi, các ngày thứ Bảy được dành để học nghệ thuật nấu ăn nghiêm túc. Các bài học hàng tuần của chúng trong các lớp học nhỏ rất phổ biến đến nỗi có một danh sách chờ gồm 30 trẻ. Phụ huynh trả 280 đô la cho khóa học, nơi con cái họ có thể vui chơi và học cách làm những món ăn ngon.<br><br>
+        Thành viên lớp học Bill, mười tuổi, nói: 'Cháu thích nấu ăn của mẹ cháu và bây giờ cháu có thể làm tốt hơn mẹ. Các thầy cô làm chúng cháu cười, đặc biệt là khi chúng cháu ngồi xuống với họ để chia sẻ thức ăn chúng cháu đã làm.'<br><br>
+        Flora mười hai tuổi, và cô bé đang gặp khó khăn khi chuẩn bị hành tây. 'Cháu thích nấu ăn. Cháu đã làm một bữa ăn cho mười người bạn mà họ thực sự thích. Sau đó, mẹ cháu đề nghị cháu tham gia một sở thích, thay vì không làm gì vào cuối tuần. Cháu đã rất vui khi ở nhà, vì vậy ban đầu cháu không mấy hào hứng. Tuy nhiên, cháu thực sự rất vui vì đã quyết định tham gia.'<br><br>
+        Giáo viên của chúng, Philippe, nói: 'Thật là vui. Trẻ em chú ý và ghi nhớ mọi thứ tốt hơn người lớn, mặc dù nhà bếp không phải lúc nào cũng gọn gàng khi chúng nấu ăn! Là người lớn, chúng ta luôn học hỏi thêm về thực phẩm. Nếu cha mẹ tạo hứng thú cho con cái nấu ăn khi chúng còn nhỏ, chúng sẽ có đủ kỹ năng để tự nấu ăn cho mình khi rời khỏi nhà.'
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer trying to do in the text?</span>
+            <ul class="options-list"><li>A. describe how some children spend their spare time.</li><li>B. warn parents not to expect too much from their children.</li><li>C. advertise schools that teach people how to cook.</li><li>D. explain why parents want to learn more about cooking.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t7_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t7_16" class="answer-detail hidden"><span class="correct-answer">A. describe how some children spend their spare time.</span><br><small>Dịch: A. mô tả cách một số trẻ em dành thời gian rảnh của chúng.</small><br><span class="explain">💡 Bài viết mô tả lớp học nấu ăn vào thứ Bảy của trẻ em.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. What can a reader find out from this text?</span>
+            <ul class="options-list"><li>A. why the classes are so successful.</li><li>B. when the next classes begin.</li><li>C. how much one lesson costs.</li><li>D. which dishes students prefer to cook on the course.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t7_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t7_17" class="answer-detail hidden"><span class="correct-answer">A. why the classes are so successful.</span><br><small>Dịch: A. tại sao các lớp học lại thành công như vậy.</small><br><span class="explain">💡 Các trích dẫn từ học viên và giáo viên cho thấy lý do lớp học được yêu thích.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. Why did Flora join this course?</span>
+            <ul class="options-list"><li>A. Her friends persuaded her to do it.</li><li>B. Her mother wanted her to develop an interest.</li><li>C. She wanted to learn to cook a big meal.</li><li>D. She felt bored at weekends, with nothing to do.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t7_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t7_18" class="answer-detail hidden"><span class="correct-answer">B. Her mother wanted her to develop an interest.</span><br><small>Dịch: B. Mẹ cô ấy muốn cô ấy phát triển một sở thích.</small><br><span class="explain">💡 “Then my mum suggested that I take up a hobby…”</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What does Philippe say about his young students?</span>
+            <ul class="options-list"><li>A. They teach their parents what they have learnt in class.</li><li>B. They have a good memory but don't always listen.</li><li>C. They keep the kitchen cleaner than adults do.</li><li>D. They will be confident about cooking in the future.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t7_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t7_19" class="answer-detail hidden"><span class="correct-answer">D. They will be confident about cooking in the future.</span><br><small>Dịch: D. Chúng sẽ tự tin về việc nấu ăn trong tương lai.</small><br><span class="explain">💡 “they will have enough skill to make food for themselves when they leave home.”</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. What would one of Philippe's students say to a friend?</span>
+            <ul class="options-list"><li>A. I was on a waiting list for ages, but now I'm on the course. Last week I cut up some onions – it was hard.</li><li>B. I go every Saturday, and now I can cook as well as my mum. I'm ten, and I'm the oldest.</li><li>C. It's great. No one is over 15 and the food looks delicious. I just wish we could eat it together instead of taking it home.</li><li>D. We made onion soup yesterday. The course is great, although there are 30 people in my class.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t7_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t7_20" class="answer-detail hidden"><span class="correct-answer">A. I was on a waiting list for ages, but now I'm on the course. Last week I cut up some onions – it was hard.</span><br><small>Dịch: A. Cháu đã phải chờ đợi rất lâu, nhưng bây giờ cháu đã được tham gia khóa học. Tuần trước cháu đã thái hành – thật khó.</small><br><span class="explain">💡 Flora đề cập đến việc gặp khó khăn với hành tây, phù hợp với lựa chọn này.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 8 -->
+<article class="glass-card test-item" data-keywords="test8 genius children parents music">
+    <div class="test-header"><span class="test-badge">Test 8</span><h2 class="test-title">Genius children</h2></div>
+    <div class="passage-en">
+        If parents bring up a child with the aim of turning the child into a genius, they will cause great damage to him. According to several leading educational psychologists, this is one of the biggest mistakes which some parents make. Generally, the child will understand very well what the parent expects, and will fail. <mark class="q19">Unrealistic parental expectations can cause great damage to the children.</mark><br><br>
+        However, if parents are not unrealistic about what they expect their children to do, but are hopeful in a sensible way, the child may succeed in doing very well especially if the parents are very supportive of their children.<br><br>
+        <mark class="q17">Michael Li is very lucky. He is fond of music, and his parents help him a lot by taking him to concerts and arranging private piano and violin lessons.</mark> Although Michael's father plays the trumpet in a large orchestra, he never makes Michael enter music competitions if he is unwilling.<br><br>
+        Michael's friend, Winston Chen, however, is not so lucky. Although both his parents are successful musicians, they set too high a standard for Winston. They want their son to be as successful as they are and so they enter him in every piano competition held. They are very unhappy when he does not win. "When I was your age, I used to win every competition I entered," Winston's father told him. <mark class="q18">Winston is always afraid that he will disappoint his parents and now he always seems quiet and unhappy.</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi8')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi8" class="passage-vi hidden">
+        Nếu cha mẹ nuôi dạy con cái với mục đích biến đứa trẻ thành thiên tài, họ sẽ gây ra tổn thương lớn cho đứa trẻ. Theo một số nhà tâm lý học giáo dục hàng đầu, đây là một trong những sai lầm lớn nhất mà một số phụ huynh mắc phải. Nói chung, đứa trẻ sẽ hiểu rất rõ những gì cha mẹ mong đợi, và sẽ thất bại. Những kỳ vọng phi thực tế của cha mẹ có thể gây ra tổn thương lớn cho con cái.<br><br>
+        Tuy nhiên, nếu cha mẹ không đặt ra những kỳ vọng phi thực tế về những gì họ mong đợi con cái mình làm, mà hy vọng một cách hợp lý, đứa trẻ có thể thành công rất tốt, đặc biệt nếu cha mẹ rất ủng hộ con cái của họ.<br><br>
+        Michael Li rất may mắn. Cậu ấy yêu thích âm nhạc, và cha mẹ cậu giúp đỡ cậu rất nhiều bằng cách đưa cậu đến các buổi hòa nhạc và sắp xếp các buổi học piano và violin riêng. Mặc dù cha của Michael chơi kèn trumpet trong một dàn nhạc lớn, ông không bao giờ bắt Michael tham gia các cuộc thi âm nhạc nếu cậu không muốn.<br><br>
+        Tuy nhiên, bạn của Michael, Winston Chen, lại không may mắn như vậy. Mặc dù cả cha và mẹ cậu đều là những nhạc sĩ thành công, họ đặt ra tiêu chuẩn quá cao cho Winston. Họ muốn con trai mình thành công như họ và vì vậy họ đăng ký cậu tham gia mọi cuộc thi piano được tổ chức. Họ rất không vui khi cậu không giành chiến thắng. "Khi bằng tuổi con, cha đã từng thắng mọi cuộc thi mà cha tham gia," cha của Winston nói với cậu. Winston luôn sợ rằng mình sẽ làm cha mẹ thất vọng và bây giờ cậu luôn tỏ ra im lặng và không vui.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What should be the best title of the passage?</span>
+            <ul class="options-list"><li>A. How parents should make a child a musician.</li><li>B. How parents should bring up a child.</li><li>C. What differences there are between two kinds of parents.</li><li>D. What aim of a child can be much earlier to reach.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t8_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t8_16" class="answer-detail hidden"><span class="correct-answer">B. How parents should bring up a child.</span><br><small>Dịch: B. Cách cha mẹ nên nuôi dạy con cái.</small><br><span class="explain">💡 Bài đọc so sánh hai cách nuôi dạy con và đưa ra lời khuyên.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. Michael is lucky because</span>
+            <ul class="options-list"><li>A. His parents help him in a sensible way.</li><li>B. His family is rich enough to have a car.</li><li>C. His father is a musician in an orchestra.</li><li>D. He is free to do anything that he likes best.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t8_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t8_17" class="answer-detail hidden"><span class="correct-answer">A. His parents help him in a sensible way.</span><br><small>Dịch: A. Cha mẹ cậu ấy giúp đỡ cậu một cách hợp lý.</small><br><span class="explain">💡 "His parents help him a lot by taking him to concerts and arranging private lessons" – nhưng không ép buộc.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. Winston's parents set so high a standard for him that</span>
+            <ul class="options-list"><li>A. He has to do his best to do everything.</li><li>B. He has made greater progress in music.</li><li>C. He is afraid that he may disappoint them.</li><li>D. He often wants to kill himself someday.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t8_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t8_18" class="answer-detail hidden"><span class="correct-answer">C. He is afraid that he may disappoint them.</span><br><small>Dịch: C. Cậu ấy sợ rằng mình có thể làm họ thất vọng.</small><br><span class="explain">💡 "Winston is always afraid that he will disappoint his parents."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. It is one of parents' mistakes if</span>
+            <ul class="options-list"><li>A. They want their child to be a musician.</li><li>B. They help their child to win music competitions.</li><li>C. They don't care for their child's education much.</li><li>D. They make their child try to achieve too much.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t8_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t8_19" class="answer-detail hidden"><span class="correct-answer">D. They make their child try to achieve too much.</span><br><small>Dịch: D. Họ bắt con mình cố gắng đạt được quá nhiều.</small><br><span class="explain">💡 "Unrealistic parental expectations can cause great damage to the children."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. What should be the author's opinion?</span>
+            <ul class="options-list"><li>A. It is unimportant to let the child develop in the way they want.</li><li>B. Parents should be supportive of their children.</li><li>C. All sensible parents can train their children to succeed in everything.</li><li>D. Unrealistic parents should arrange private lessons for their children.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t8_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t8_20" class="answer-detail hidden"><span class="correct-answer">B. Parents should be supportive of their children.</span><br><small>Dịch: B. Cha mẹ nên ủng hộ con cái của họ.</small><br><span class="explain">💡 Toàn bài nhấn mạnh việc cha mẹ nên hỗ trợ thay vì gây áp lực.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 9 -->
+<article class="glass-card test-item" data-keywords="test9 film review james bond quantum">
+    <div class="test-header"><span class="test-badge">Test 9</span><h2 class="test-title">One to Watch – Film Review</h2></div>
+    <div class="passage-en">
+        I'm a big fan of films featuring the spy James Bond. I've got most of them on DVD. We've recently bought Quantum of Solace, in which Daniel Craig plays the part of Bond. I don't know why the film's got that name – but it's a great movie, anyway.<br><br>
+        All the actors who've played James Bond have been great, but <mark class="q17">Daniel Craig, who's made lots of other films, plays the part better than any of them.</mark> Even though he doesn't talk very much, I think he's the most perfect actor for the role. <mark class="q18">He even does a few of the more dangerous things in the film himself, instead of getting someone else to do them.</mark> I did wonder sometimes whether he'd be clever enough to defeat the bad people – but I'm not going to tell you the ending! The actress who stars with Craig gives a fantastic performance too – I loved all the glamorous clothes she wore!<br><br>
+        The director probably had a hard job making this Bond film as full of action as earlier ones. But the excitement starts right at the beginning here, with a car chase along a mountain road, and plenty of other thrilling scenes, too – Bond leaping off tall buildings and so on. <mark class="q19">Unfortunately I found the story difficult to follow in places, and it also seemed to be over very quickly – it lasted under two hours.</mark> I also felt there weren't as many jokes as in the old Bond films. And where was all the ridiculous Bond equipment – the underwater car or exploding watch that everyone laughed at? <mark class="q20">This is a more serious, darker Bond film, but I still really enjoyed it.</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi9')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi9" class="passage-vi hidden">
+        Tôi là một fan lớn của những bộ phim về điệp viên James Bond. Tôi có hầu hết chúng trên DVD. Gần đây chúng tôi đã mua Quantum of Solace, trong đó Daniel Craig đóng vai Bond. Tôi không biết tại sao bộ phim lại có cái tên đó – nhưng dù sao đó cũng là một bộ phim tuyệt vời.<br><br>
+        Tất cả các diễn viên đã từng đóng James Bond đều rất tuyệt, nhưng Daniel Craig, người đã đóng rất nhiều phim khác, thể hiện vai diễn này tốt hơn bất kỳ ai trong số họ. Mặc dù anh ấy không nói nhiều, tôi nghĩ anh ấy là diễn viên hoàn hảo nhất cho vai diễn này. Anh ấy thậm chí còn tự mình thực hiện một vài cảnh nguy hiểm hơn trong phim, thay vì nhờ người khác làm thay. Đôi khi tôi tự hỏi liệu anh ấy có đủ thông minh để đánh bại những kẻ xấu hay không – nhưng tôi sẽ không tiết lộ cho bạn cái kết đâu! Nữ diễn viên đóng cùng Craig cũng có một màn trình diễn tuyệt vời – tôi yêu tất cả những bộ quần áo lộng lẫy mà cô ấy mặc!<br><br>
+        Đạo diễn có lẽ đã rất vất vả để làm cho bộ phim Bond này đầy hành động như những phần trước. Nhưng sự phấn khích bắt đầu ngay từ đầu phim, với một màn rượt đuổi xe hơi dọc theo con đường núi, và rất nhiều cảnh hồi hộp khác nữa – Bond nhảy khỏi những tòa nhà cao tầng, v.v. Thật không may, tôi thấy câu chuyện có những chỗ khó theo dõi, và nó cũng dường như kết thúc rất nhanh – bộ phim kéo dài chưa đầy hai tiếng. Tôi cũng cảm thấy không có nhiều câu nói đùa như trong những bộ phim Bond cũ. Và đâu rồi tất cả những thiết bị Bond kỳ quặc – chiếc xe dưới nước hay chiếc đồng hồ phát nổ mà mọi người đã từng cười? Đây là một bộ phim Bond nghiêm túc hơn, tối tăm hơn, nhưng tôi vẫn thực sự thích nó.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is Jessica trying to do in her essay?</span>
+            <ul class="options-list"><li>A. describe how Daniel Craig got the part of James Bond</li><li>B. explain what first attracted her to Bond films</li><li>C. tell readers about the Bond DVDs she owns</li><li>D. give a balanced view of a Bond film she has seen</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t9_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t9_16" class="answer-detail hidden"><span class="correct-answer">D. give a balanced view of a Bond film she has seen</span><br><small>Dịch: D. đưa ra một cái nhìn cân bằng về một bộ phim Bond mà cô ấy đã xem.</small><br><span class="explain">💡 Jessica nêu cả điểm tốt và điểm chưa tốt của phim.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. What can a reader find out from Jessica's essay?</span>
+            <ul class="options-list"><li>A. whether Quantum of Solace is her favourite Bond film</li><li>B. what other films Daniel Craig has made</li><li>C. whether she thinks Daniel Craig is the best James Bond</li><li>D. which other actors have played James Bond</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t9_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t9_17" class="answer-detail hidden"><span class="correct-answer">C. whether she thinks Daniel Craig is the best James Bond</span><br><small>Dịch: C. liệu cô ấy có nghĩ Daniel Craig là James Bond xuất sắc nhất hay không.</small><br><span class="explain">💡 "Daniel Craig... plays the part better than any of them."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. What does Jessica tell us about Craig in the new Bond film?</span>
+            <ul class="options-list"><li>A. He performs some of the action scenes.</li><li>B. He wears some stylish clothes.</li><li>C. He is given a lot of lines to say.</li><li>D. He looks strong and fit enough to fight the criminals.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t9_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t9_18" class="answer-detail hidden"><span class="correct-answer">A. He performs some of the action scenes.</span><br><small>Dịch: A. Anh ấy tự thực hiện một số cảnh hành động.</small><br><span class="explain">💡 "He even does a few of the more dangerous things in the film himself."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What is one problem with the film, according to Jessica?</span>
+            <ul class="options-list"><li>A. It has jokes that aren't very funny.</li><li>B. It seems a bit too long.</li><li>C. It has too much silly technology in it.</li><li>D. It's sometimes hard to understand what's happening.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t9_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t9_19" class="answer-detail hidden"><span class="correct-answer">D. It's sometimes hard to understand what's happening.</span><br><small>Dịch: D. Đôi khi thật khó để hiểu chuyện gì đang xảy ra.</small><br><span class="explain">💡 "Unfortunately I found the story difficult to follow in places."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. Which of these might appear in a magazine review of the new Bond film?</span>
+            <ul class="options-list"><li>A. It's full of excitement, with Bond jumping across rooftops, so don't be disappointed by the slow start.</li><li>B. The director wanted to move away from the last Bond film and include a bit less action.</li><li>C. I'm not sure the title tells you much... but be prepared to watch a rather different kind of Bond movie.</li><li>D. Daniel Craig performed well as James Bond, but the main female star was disappointing.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t9_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t9_20" class="answer-detail hidden"><span class="correct-answer">C. I'm not sure the title tells you much... but be prepared to watch a rather different kind of Bond movie.</span><br><small>Dịch: C. Tôi không chắc tiêu đề nói lên nhiều điều... nhưng hãy chuẩn bị để xem một thể loại phim Bond khá khác biệt.</small><br><span class="explain">💡 Bài review đề cập đến tiêu đề khó hiểu và phong cách khác biệt của phim.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 10 -->
+<article class="glass-card test-item" data-keywords="test10 travelling abroad holidays">
+    <div class="test-header"><span class="test-badge">Test 10</span><h2 class="test-title">Travelling Abroad</h2></div>
+    <div class="passage-en">
+        Why do tourists think that the first thing they should do when they visit a new place is go and see cathedrals, museums and monuments? There are many things I like about travelling, but queuing up to buy museum tickets then having your visit ruined by noisy tour groups is not one of them. <mark class="q16">The things that make places special are all around the famous buildings, not inside them.</mark><br><br>
+        My recent trip to India is a good example of this. <mark class="q17">By far the most interesting part of it was getting to know people – bicycle-taxi drivers, policemen riding elephants and children trying to earn some money by cleaning shoes.</mark> It was all so amazing that I didn't need to do any 'proper' sightseeing.<br><br>
+        I also have fantastic memories of Florence. It was a boiling hot day and the queue to the art gallery was at least a kilometre long. <mark class="q18">Instead of joining it I sat in a shady square, ate a delicious pizza and listened to a man singing opera songs to only a few listeners.</mark> If I had stuck to my original plan I would have missed this experience.<br><br>
+        One of the best things about travelling is creating memories to bring back. When I got back home from a holiday in Malaysia, I made some of the dishes I'd tasted in the food market. <mark class="q19">Maybe my results weren't as good as the real thing, but they reminded me of the places and the people I'd met – far better than anything from a souvenir shop.</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi10')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi10" class="passage-vi hidden">
+        Tại sao khách du lịch nghĩ rằng điều đầu tiên họ nên làm khi đến thăm một nơi mới là đi xem các nhà thờ lớn, bảo tàng và di tích? Có rất nhiều điều tôi thích về du lịch, nhưng xếp hàng để mua vé vào bảo tàng rồi bị những đoàn khách ồn ào phá hỏng chuyến thăm quan không phải là một trong số đó. Những điều làm cho các địa điểm trở nên đặc biệt đều ở xung quanh các tòa nhà nổi tiếng, chứ không phải ở bên trong chúng.<br><br>
+        Chuyến đi gần đây của tôi đến Ấn Độ là một ví dụ điển hình cho điều này. Cho đến nay, phần thú vị nhất của chuyến đi là được làm quen với mọi người – những người lái xe taxi đạp, cảnh sát cưỡi voi và trẻ em cố gắng kiếm một ít tiền bằng cách đánh giày. Tất cả đều tuyệt vời đến mức tôi không cần phải tham quan 'đúng nghĩa' gì cả.<br><br>
+        Tôi cũng có những kỷ niệm tuyệt vời về Florence. Hôm đó là một ngày nắng nóng như thiêu và hàng người xếp hàng vào phòng trưng bày nghệ thuật dài ít nhất một km. Thay vì xếp hàng, tôi ngồi ở một quảng trường râm mát, ăn một chiếc pizza ngon tuyệt và lắng nghe một người đàn ông hát opera chỉ cho một vài thính giả. Nếu tôi cứ giữ nguyên kế hoạch ban đầu, tôi đã bỏ lỡ trải nghiệm này.<br><br>
+        Một trong những điều tuyệt vời nhất của du lịch là tạo ra những kỷ niệm để mang về. Khi tôi trở về nhà sau kỳ nghỉ ở Malaysia, tôi đã làm một số món ăn mà tôi đã nếm thử ở chợ thực phẩm. Có lẽ kết quả của tôi không ngon bằng đồ thật, nhưng chúng gợi cho tôi nhớ về những địa điểm và những người tôi đã gặp – tốt hơn nhiều so với bất cứ thứ gì từ cửa hàng lưu niệm.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is Josh trying to do in this article?</span>
+            <ul class="options-list"><li>A. explain what he likes to do on holiday.</li><li>B. recommend places for tourists to visit.</li><li>C. complain about the way tourists behave.</li><li>D. describe his favourite holiday destination.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t10_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t10_16" class="answer-detail hidden"><span class="correct-answer">A. explain what he likes to do on holiday.</span><br><small>Dịch: A. giải thích những gì anh ấy thích làm trong kỳ nghỉ.</small><br><span class="explain">💡 Bài viết chia sẻ quan điểm du lịch của tác giả và những trải nghiệm cá nhân.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. In India, Josh enjoyed</span>
+            <ul class="options-list"><li>A. riding on an elephant.</li><li>B. going around famous buildings.</li><li>C. talking to different people.</li><li>D. playing with children.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t10_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t10_17" class="answer-detail hidden"><span class="correct-answer">C. talking to different people.</span><br><small>Dịch: C. nói chuyện với nhiều người khác nhau.</small><br><span class="explain">💡 "By far the most interesting part of it was getting to know people."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. On his trip to Florence, Josh</span>
+            <ul class="options-list"><li>A. got away from the crowds.</li><li>B. went to the opera.</li><li>C. visited the art gallery.</li><li>D. walked around in the sunshine.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t10_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t10_18" class="answer-detail hidden"><span class="correct-answer">A. got away from the crowds.</span><br><small>Dịch: A. tránh xa đám đông.</small><br><span class="explain">💡 "Instead of joining it I sat in a shady square" – anh ấy không xếp hàng cùng đám đông.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. The Malaysian food that Josh made at home</span>
+            <ul class="options-list"><li>A. was difficult to prepare.</li><li>B. was better than the market food.</li><li>C. didn't taste very good.</li><li>D. brought back happy memories.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t10_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t10_19" class="answer-detail hidden"><span class="correct-answer">D. brought back happy memories.</span><br><small>Dịch: D. gợi lại những kỷ niệm vui.</small><br><span class="explain">💡 "they reminded me of the places and the people I'd met."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. Which postcard would Josh write to his friend?</span>
+            <ul class="options-list"><li>A. I went around this museum of local history with a group and the guide gave us lots of interesting information.</li><li>B. I've done the cathedral, the castle and the art gallery and I'm looking forward to the museum.</li><li>C. I haven't visited any of the important sights but I've learnt a lot about this interesting country.</li><li>D. This is a fantastic place – lots of souvenir shops with very reasonable prices.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t10_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t10_20" class="answer-detail hidden"><span class="correct-answer">C. I haven't visited any of the important sights but I've learnt a lot about this interesting country.</span><br><small>Dịch: C. Tôi chưa đến thăm bất kỳ thắng cảnh quan trọng nào nhưng tôi đã học được rất nhiều về đất nước thú vị này.</small><br><span class="explain">💡 Phù hợp với triết lý du lịch của Josh: không cần đến các điểm tham quan nổi tiếng.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 11 -->
+<article class="glass-card test-item" data-keywords="test11 north pole expedition avery">
+    <div class="test-header"><span class="test-badge">Test 11</span><h2 class="test-title">Race to the North Pole</h2></div>
+    <div class="passage-en">
+        <mark class="q16">Tom Avery is the youngest Briton to have reached both poles. He and his team recently followed the route taken by Robert Peary in his 1909 expedition to the North Pole.</mark><br><br>
+        Both men left from Cape Columbia in Canada but Peary's team was larger. Peary also had four support groups and every 160 kilometres a group would leave food behind and turn back. This meant the team decreased in size as he went north. <mark class="q17">Avery's team didn't have the extra men, but they had food dropped by plane at four locations.</mark><br><br>
+        Although Avery's team had the benefit of modern technology, <mark class="q18">Avery thinks this did not make much difference. 'Your speed depends on the dogs and how quickly you can get a sledge through the ice. We also had to deal with the same dangers. At the end of winter, some ice is only 7 centimetres thick and it can break easily under your weight. Peary was also more experienced than us and had been on several expeditions to the Arctic.'</mark><br><br>
+        Avery believes they owe their success to the 16 Inuit dogs that pulled the sledge. 'Our dogs worked in teams of 8. They kept us going. <mark class="q19">In the evenings, I would thank every one of them.</mark>' Travelling with dogs is the best form of Arctic transport. You cannot do the journey in that time by any other method.<br><br>
+        Some historians say that Peary could not have reached the North Pole in 39 days. But Avery's team actually beat this time, becoming the fastest to reach the North Pole on foot. <mark class="q20">Avery says, 'We told everyone it could be done so it was important not to fail. But it was hard, especially towards the end when the ice was melting quickly.'</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi11')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi11" class="passage-vi hidden">
+        Tom Avery là người Anh trẻ tuổi nhất từng đặt chân đến cả hai cực. Anh và đội của mình gần đây đã đi theo lộ trình mà Robert Peary đã thực hiện trong chuyến thám hiểm năm 1909 đến Bắc Cực.<br><br>
+        Cả hai người đều xuất phát từ Cape Columbia ở Canada nhưng đội của Peary đông hơn. Peary còn có bốn nhóm hỗ trợ và cứ mỗi 160 km, một nhóm sẽ để lại lương thực và quay trở lại. Điều này có nghĩa là đội ngũ giảm dần về quy mô khi ông đi về phía bắc. Đội của Avery không có thêm người, nhưng họ được thả lương thực bằng máy bay ở bốn địa điểm.<br><br>
+        Mặc dù đội của Avery có lợi thế về công nghệ hiện đại, Avery cho rằng điều này không tạo ra nhiều khác biệt. 'Tốc độ của bạn phụ thuộc vào những chú chó và bạn có thể đưa xe trượt qua băng nhanh đến mức nào. Chúng tôi cũng phải đối mặt với những nguy hiểm tương tự. Vào cuối mùa đông, một số lớp băng chỉ dày 7 cm và nó có thể dễ dàng vỡ ra dưới sức nặng của bạn. Peary cũng giàu kinh nghiệm hơn chúng tôi và đã từng tham gia một số cuộc thám hiểm đến Bắc Cực.'<br><br>
+        Avery tin rằng họ có được thành công là nhờ 16 chú chó Inuit kéo xe trượt tuyết. 'Những chú chó của chúng tôi làm việc theo nhóm 8 con. Chúng đã giúp chúng tôi tiếp tục. Vào các buổi tối, tôi sẽ cảm ơn từng con một.' Di chuyển cùng chó là hình thức vận chuyển tốt nhất ở Bắc Cực. Bạn không thể thực hiện hành trình trong thời gian đó bằng bất kỳ phương thức nào khác.<br><br>
+        Một số nhà sử học nói rằng Peary không thể đến Bắc Cực trong 39 ngày. Nhưng đội của Avery thực sự đã đánh bại thời gian này, trở thành những người nhanh nhất đến Bắc Cực bằng chân. Avery nói: 'Chúng tôi đã nói với mọi người rằng điều đó có thể được thực hiện vì vậy điều quan trọng là không được thất bại. Nhưng thật khó khăn, đặc biệt là về cuối khi băng đang tan rất nhanh.'
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer trying to do in the text?</span>
+            <ul class="options-list"><li>A. explain why people travel to the North Pole</li><li>B. suggest possible ways of reaching the North Pole</li><li>C. describe two challenging journeys to the North Pole</li><li>D. compare the characters of people who went to the North Pole</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t11_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t11_16" class="answer-detail hidden"><span class="correct-answer">C. describe two challenging journeys to the North Pole</span><br><small>Dịch: C. mô tả hai hành trình đầy thử thách đến Bắc Cực.</small><br><span class="explain">💡 Bài so sánh chuyến thám hiểm của Peary và Avery đến Bắc Cực.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. How was Avery's North Pole expedition different from that of Peary's?</span>
+            <ul class="options-list"><li>A. Avery's team was larger.</li><li>B. They did not take the same route.</li><li>C. Avery's team was supplied by air.</li><li>D. They did not leave from the same place.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t11_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t11_17" class="answer-detail hidden"><span class="correct-answer">C. Avery's team was supplied by air.</span><br><small>Dịch: C. Đội của Avery được tiếp tế bằng đường hàng không.</small><br><span class="explain">💡 "they had food dropped by plane at four locations."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. Avery believes that having modern technology</span>
+            <ul class="options-list"><li>A. was of limited importance.</li><li>B. helped them to travel faster.</li><li>C. improved the safety of the whole team.</li><li>D. prevented them experiencing the real North Pole.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t11_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t11_18" class="answer-detail hidden"><span class="correct-answer">A. was of limited importance.</span><br><small>Dịch: A. có tầm quan trọng hạn chế.</small><br><span class="explain">💡 "Avery thinks this did not make much difference."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What was Avery's attitude towards the Inuit dogs?</span>
+            <ul class="options-list"><li>A. He regretted not taking more dogs.</li><li>B. He thought they were well trained.</li><li>C. He was very grateful to the dogs.</li><li>D. He was surprised by their speed.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t11_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t11_19" class="answer-detail hidden"><span class="correct-answer">C. He was very grateful to the dogs.</span><br><small>Dịch: C. Anh ấy rất biết ơn những chú chó.</small><br><span class="explain">💡 "In the evenings, I would thank every one of them."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. What is the best title for this text?</span>
+            <ul class="options-list"><li>A. How to lead a team</li><li>B. An accident in the Arctic</li><li>C. Discovering new routes</li><li>D. Proving it's possible</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t11_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t11_20" class="answer-detail hidden"><span class="correct-answer">D. Proving it's possible</span><br><small>Dịch: D. Chứng minh điều đó là khả thi.</small><br><span class="explain">💡 "We told everyone it could be done so it was important not to fail."</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 12 -->
+<article class="glass-card test-item" data-keywords="test12 body shop business">
+    <div class="test-header"><span class="test-badge">Test 12</span><h2 class="test-title">The Body Shop</h2></div>
+    <div class="passage-en">
+        When I opened the first 'Body Shop' in 1976 my only object was to earn enough to feed my children. Today 'The Body Shop' is an international company rapidly growing all around the world. In the years since we began I have learned a lot. <mark class="q16">Much of what I have learned will be found in this book, for I believe that we, as a company, have something worth saying about how to run a successful business without giving up what we really believe in.</mark><br><br>
+        It's not a normal business book, nor is it just about my life. <mark class="q17">The message is that to succeed in business you have to be different.</mark> <mark class="q18">Business can be fun, a business can be run with love and it can do good.</mark> In business, as in life, I need to enjoy myself, to have a feeling of family and to feel excited by the unexpected. <mark class="q19">I have always wanted the people who work for 'The Body Shop' to feel the same way.</mark><br><br>
+        Now this book sends these ideas of mine out into the world, makes them public. I'd like to think there are no limits to our 'family', no limits to what can be done. I find that an exciting thought. I hope you do, too.
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi12')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi12" class="passage-vi hidden">
+        Khi tôi mở cửa hàng 'Body Shop' đầu tiên vào năm 1976, mục tiêu duy nhất của tôi là kiếm đủ tiền nuôi con. Ngày nay, 'The Body Shop' là một công ty quốc tế đang phát triển nhanh chóng trên toàn thế giới. Trong những năm qua kể từ khi chúng tôi bắt đầu, tôi đã học được rất nhiều điều. Phần lớn những gì tôi đã học sẽ được tìm thấy trong cuốn sách này, vì tôi tin rằng chúng tôi, với tư cách là một công ty, có điều gì đó đáng để nói về cách điều hành một doanh nghiệp thành công mà không từ bỏ những gì chúng tôi thực sự tin tưởng.<br><br>
+        Đó không phải là một cuốn sách kinh doanh bình thường, cũng không chỉ kể về cuộc đời tôi. Thông điệp là để thành công trong kinh doanh, bạn phải khác biệt. Kinh doanh có thể vui vẻ, một doanh nghiệp có thể được điều hành bằng tình yêu thương và nó có thể làm điều tốt. Trong kinh doanh, cũng như trong cuộc sống, tôi cần được tận hưởng bản thân, có cảm giác gia đình và cảm thấy hào hứng trước những điều bất ngờ. Tôi đã luôn mong muốn những người làm việc cho 'The Body Shop' cũng cảm thấy như vậy.<br><br>
+        Bây giờ cuốn sách này gửi những ý tưởng của tôi ra thế giới, công khai chúng. Tôi muốn nghĩ rằng không có giới hạn nào cho 'gia đình' của chúng tôi, không có giới hạn nào cho những gì có thể làm được. Tôi thấy đó là một suy nghĩ thú vị. Tôi hy vọng bạn cũng vậy.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer's main purpose in writing this text?</span>
+            <ul class="options-list"><li>A. to introduce her ideas to the reader</li><li>B. to tell the reader her life story</li><li>C. to explain how international companies operate</li><li>D. to tell the reader how she brought up a family</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t12_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t12_16" class="answer-detail hidden"><span class="correct-answer">A. to introduce her ideas to the reader</span><br><small>Dịch: A. giới thiệu ý tưởng của mình đến người đọc.</small><br><span class="explain">💡 Tác giả muốn chia sẻ điều mình học được về kinh doanh.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. What would someone learn from this text?</span>
+            <ul class="options-list"><li>A. what the writer's book is about</li><li>B. how to write a book about business</li><li>C. what the writer's family is like</li><li>D. how to make a lot of money</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t12_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t12_17" class="answer-detail hidden"><span class="correct-answer">A. what the writer's book is about</span><br><small>Dịch: A. cuốn sách của tác giả nói về điều gì.</small><br><span class="explain">💡 Tác giả nói về cuốn sách và ý tưởng trong đó.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. How does the writer feel about the business she runs?</span>
+            <ul class="options-list"><li>A. It is not like any other company.</li><li>B. She just runs it for her own entertainment.</li><li>C. She doesn't care about success if her children are fed.</li><li>D. It is likely to become even more successful.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t12_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t12_18" class="answer-detail hidden"><span class="correct-answer">A. It is not like any other company.</span><br><small>Dịch: A. Nó không giống bất kỳ công ty nào khác.</small><br><span class="explain">💡 "Business can be fun, a business can be run with love..." – triết lý kinh doanh khác biệt.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What kind of workers does the writer like to employ?</span>
+            <ul class="options-list"><li>A. workers who have the same attitudes as she does</li><li>B. workers who get on well with the public</li><li>C. workers who can explain her ideas</li><li>D. workers who have their own families</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t12_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t12_19" class="answer-detail hidden"><span class="correct-answer">A. workers who have the same attitudes as she does</span><br><small>Dịch: A. những nhân viên có cùng thái độ như bà.</small><br><span class="explain">💡 "I have always wanted the people who work for 'The Body Shop' to feel the same way."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. What kind of person does the writer seem to be?</span>
+            <ul class="options-list"><li>A. She seems to be someone with strong opinions.</li><li>B. She doesn't seem to be very confident.</li><li>C. She is mainly interested in making money.</li><li>D. She sees running a business as just a job.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t12_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t12_20" class="answer-detail hidden"><span class="correct-answer">A. She seems to be someone with strong opinions.</span><br><small>Dịch: A. Bà ấy dường như là người có chính kiến mạnh mẽ.</small><br><span class="explain">💡 Bài viết thể hiện rõ quan điểm cá nhân về triết lý kinh doanh.</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 13 -->
+<article class="glass-card test-item" data-keywords="test13 summer jobs students">
+    <div class="test-header"><span class="test-badge">Test 13</span><h2 class="test-title">Summer Jobs for Students</h2></div>
+    <div class="passage-en">
+        Employers are more and more interested in taking on students during their holiday periods. Students can do the easier tasks and free up time for their permanent employees to concentrate on the more demanding ones. Although there is little financial reward for students, it is a great chance to explore their interests and add to their CVs. <mark class="q16">However, few students know what jobs may be available.</mark><br><br>
+        Colleges sometimes advertise summer jobs on their notice-boards and in newspapers, and there are also well-known international organizations which can help. <mark class="q17">Students can also search the web, find an interesting company and email the manager to ask what temporary jobs exist. This may sound time-consuming, but students then get to work in the company of their choice, so it is what I recommend.</mark><br><br>
+        As a science student, two years ago I spent ten weeks in a laboratory in California, helping a group of researchers with their work. <mark class="q18">To begin with, the job seemed uninteresting because my responsibilities were not clear, but when I started working on a range of projects, such as writing research papers and creating web pages, my attitude changed.</mark><br><br>
+        I was paid enough to cover all my daily needs, so I had no financial worries. One of my jobs was to prepare educational material for schools. This was an entirely new challenge which I enjoyed so much that <mark class="q19">I decided to train as a teacher rather than a researcher when I got back.</mark> My only regret was that I'd been too busy to learn more about the USA, but then a good summer job seldom leaves you much free time and you should be prepared for that.
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi13')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi13" class="passage-vi hidden">
+        Các nhà tuyển dụng ngày càng quan tâm đến việc thuê sinh viên trong kỳ nghỉ của họ. Sinh viên có thể làm những công việc dễ dàng hơn và giải phóng thời gian cho nhân viên chính thức của họ để tập trung vào những công việc đòi hỏi khắt khe hơn. Mặc dù phần thưởng tài chính cho sinh viên không nhiều, nhưng đó là cơ hội tuyệt vời để khám phá sở thích của họ và bổ sung vào CV. Tuy nhiên, rất ít sinh viên biết những công việc nào có sẵn.<br><br>
+        Các trường đại học đôi khi quảng cáo việc làm mùa hè trên bảng thông báo và trên báo, và cũng có những tổ chức quốc tế nổi tiếng có thể giúp đỡ. Sinh viên cũng có thể tìm kiếm trên web, tìm một công ty thú vị và gửi email cho người quản lý để hỏi xem có những công việc tạm thời nào. Điều này nghe có vẻ tốn thời gian, nhưng sau đó sinh viên được làm việc trong công ty mình chọn, vì vậy đó là điều tôi khuyến nghị.<br><br>
+        Là một sinh viên khoa học, hai năm trước tôi đã dành mười tuần trong một phòng thí nghiệm ở California, giúp một nhóm các nhà nghiên cứu làm việc của họ. Ban đầu, công việc có vẻ không thú vị vì trách nhiệm của tôi không rõ ràng, nhưng khi tôi bắt đầu làm việc trên một loạt các dự án, chẳng hạn như viết báo cáo nghiên cứu và tạo trang web, thái độ của tôi đã thay đổi.<br><br>
+        Tôi được trả đủ để trang trải mọi nhu cầu hàng ngày, vì vậy tôi không có lo lắng về tài chính. Một trong những công việc của tôi là chuẩn bị tài liệu giáo dục cho các trường học. Đây là một thử thách hoàn toàn mới mà tôi rất thích đến nỗi tôi đã quyết định đào tạo để trở thành giáo viên thay vì nhà nghiên cứu khi tôi trở về. Điều hối tiếc duy nhất của tôi là tôi đã quá bận rộn để tìm hiểu thêm về nước Mỹ, nhưng một công việc mùa hè tốt hiếm khi để lại cho bạn nhiều thời gian rảnh rỗi và bạn nên chuẩn bị cho điều đó.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What's the writer's main reason for writing the text?</span>
+            <ul class="options-list"><li>A. to warn students about low-paid summer jobs</li><li>B. to offer students interesting summer jobs</li><li>C. to encourage students to look for summer jobs</li><li>D. to describe the best summer jobs for students</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t13_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t13_16" class="answer-detail hidden"><span class="correct-answer">C. to encourage students to look for summer jobs</span><br><small>Dịch: C. khuyến khích sinh viên tìm việc làm mùa hè.</small><br><span class="explain">💡 Tác giả chia sẻ kinh nghiệm để khuyến khích sinh viên tìm việc hè.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. The writer says the best way to find a good summer job is</span>
+            <ul class="options-list"><li>A. to ask their own colleges for help.</li><li>B. to read the job advertisements in the press.</li><li>C. to join an organized student programme.</li><li>D. to contact possible employers directly.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t13_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t13_17" class="answer-detail hidden"><span class="correct-answer">D. to contact possible employers directly.</span><br><small>Dịch: D. liên hệ trực tiếp với nhà tuyển dụng tiềm năng.</small><br><span class="explain">💡 "Students can also search the web, find an interesting company and email the manager."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. The writer found the California job disappointing at first because</span>
+            <ul class="options-list"><li>A. he was not sure what he had to do.</li><li>B. he had to work on too many projects.</li><li>C. he did not like research work.</li><li>D. he lacked good computer skills.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t13_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t13_18" class="answer-detail hidden"><span class="correct-answer">A. he was not sure what he had to do.</span><br><small>Dịch: A. anh ấy không chắc mình phải làm gì.</small><br><span class="explain">💡 "the job seemed uninteresting because my responsibilities were not clear."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. In what way did the California job benefit the writer?</span>
+            <ul class="options-list"><li>A. It allowed him to save some money.</li><li>B. It gave him contacts he could use later.</li><li>C. It made him change his career plans.</li><li>D. It taught him what life is like in the USA.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t13_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t13_19" class="answer-detail hidden"><span class="correct-answer">C. It made him change his career plans.</span><br><small>Dịch: C. Nó khiến anh ấy thay đổi kế hoạch nghề nghiệp.</small><br><span class="explain">💡 "I decided to train as a teacher rather than a researcher."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. Which of these could be the writer speaking?</span>
+            <ul class="options-list"><li>A. A summer job is a good way of getting to see the world.</li><li>B. Students are often unaware of summer job opportunities.</li><li>C. Employers are unwilling to offer summer jobs to students.</li><li>D. Students should be paid for doing summer jobs.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t13_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t13_20" class="answer-detail hidden"><span class="correct-answer">B. Students are often unaware of summer job opportunities.</span><br><small>Dịch: B. Sinh viên thường không biết về các cơ hội việc làm mùa hè.</small><br><span class="explain">💡 "However, few students know what jobs may be available."</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 14 -->
+<article class="glass-card test-item" data-keywords="test14 life without tv experiment">
+    <div class="test-header"><span class="test-badge">Test 14</span><h2 class="test-title">Life without the box</h2></div>
+    <div class="passage-en">
+        Could we live without a TV for one year? What would you do with all that spare time? <mark class="q16">Philippa Carling wanted to see if it was possible and persuaded her family to give theirs up for one whole year.</mark><br><br>
+        'I live with my husband and our two children,' explains Philippa, 'and I realized just how much time we spent sitting in front of the TV. The children switched it on first thing in the morning and again when they got back from school. My husband and I were no better. We'd spend the evening together talking about very little other than what programme was on at the time. <mark class="q17">But then the family decided, after lots of arguments, that we would try to do without it for one year.</mark> We had the Internet and everyone was allowed to watch some recorded programmes if they had a good reason for doing so.' And so, on 24th July last year, the Carling family sold their TV.<br><br>
+        Eleven months have now gone by and Philippa believes the experiment has been a great success. As she explains: <mark class="q19">'We were all surprised at how easy it was. The immediate result was we all started to read a lot more, including the children. We spend time together after dinner playing board games around the table and the children finish their homework a lot quicker than before.</mark> We talk about what will happen when the year comes to an end and the children have always said they want the TV back. But they've also admitted that life has been good without it.'<br><br>
+        So will the TV return when the year comes to an end next month? 'We're not sure,' says Philippa. <mark class="q20">'We might decide to buy a new one or we might not. The important thing is we've all learnt that life can carry on without one. It can even be fun!'</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi14')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi14" class="passage-vi hidden">
+        Liệu chúng ta có thể sống mà không có TV trong một năm không? Bạn sẽ làm gì với tất cả thời gian rảnh rỗi đó? Philippa Carling muốn xem liệu điều đó có khả thi không và đã thuyết phục gia đình mình từ bỏ TV trong suốt một năm.<br><br>
+        Philippa giải thích: "Tôi sống với chồng và hai đứa con của chúng tôi, và tôi nhận ra chúng tôi đã dành bao nhiêu thời gian ngồi trước TV. Lũ trẻ bật nó lên ngay từ sáng sớm và một lần nữa khi chúng đi học về. Chồng tôi và tôi cũng không khá hơn. Chúng tôi dành cả buổi tối cùng nhau nói chuyện rất ít về những thứ khác ngoài chương trình gì đang chiếu vào lúc đó. Nhưng sau đó gia đình đã quyết định, sau rất nhiều cuộc tranh luận, rằng chúng tôi sẽ cố gắng sống mà không có nó trong một năm. Chúng tôi có Internet và mọi người được phép xem một số chương trình đã ghi hình nếu họ có lý do chính đáng để làm như vậy." Và thế là, vào ngày 24 tháng 7 năm ngoái, gia đình Carling đã bán TV của họ.<br><br>
+        Mười một tháng đã trôi qua và Philippa tin rằng cuộc thử nghiệm đã thành công rực rỡ. Như bà giải thích: "Tất cả chúng tôi đều ngạc nhiên về việc nó dễ dàng như thế nào. Kết quả ngay lập tức là tất cả chúng tôi bắt đầu đọc nhiều hơn rất nhiều, bao gồm cả lũ trẻ. Chúng tôi dành thời gian bên nhau sau bữa tối để chơi các trò chơi bàn cờ quanh bàn và lũ trẻ hoàn thành bài tập về nhà nhanh hơn nhiều so với trước đây. Chúng tôi nói về những gì sẽ xảy ra khi một năm kết thúc và lũ trẻ luôn nói rằng chúng muốn có TV trở lại. Nhưng chúng cũng thừa nhận rằng cuộc sống vẫn tốt đẹp mà không có nó."<br><br>
+        Vậy liệu TV có quay trở lại khi một năm kết thúc vào tháng tới không? "Chúng tôi không chắc chắn," Philippa nói. "Chúng tôi có thể quyết định mua một cái mới hoặc có thể không. Điều quan trọng là tất cả chúng tôi đã học được rằng cuộc sống vẫn có thể tiếp tục mà không có nó. Nó thậm chí có thể rất vui!"
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer trying to do in this text?</span>
+            <ul class="options-list"><li>A. explain how a family lived without a TV</li><li>B. warn parents about the dangers of TV</li><li>C. persuade readers to give up their TV for a year</li><li>D. argue that TV programmes are boring</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t14_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t14_16" class="answer-detail hidden"><span class="correct-answer">A. explain how a family lived without a TV</span><br><small>Dịch: A. giải thích cách một gia đình sống mà không có TV.</small><br><span class="explain">💡 Bài viết kể về trải nghiệm của một gia đình từ bỏ TV.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. What do we learn about Philippa's family?</span>
+            <ul class="options-list"><li>A. They argued which programmes to watch.</li><li>B. She and her husband didn't watch much TV.</li><li>C. They all agreed to try the experiment.</li><li>D. Their TV was on all day.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t14_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t14_17" class="answer-detail hidden"><span class="correct-answer">C. They all agreed to try the experiment.</span><br><small>Dịch: C. Tất cả họ đều đồng ý thử thí nghiệm.</small><br><span class="explain">💡 "the family decided, after lots of arguments, that we would try to do without it for one year."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. The family used the Internet</span>
+            <ul class="options-list"><li>A. to watch TV programmes.</li><li>B. to communicate with others who were doing the same experiment.</li><li>C. to find good reasons for not having a TV.</li><li>D. to find out which programmes they were missing.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t14_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t14_18" class="answer-detail hidden"><span class="correct-answer">A. to watch TV programmes.</span><br><small>Dịch: A. để xem các chương trình TV.</small><br><span class="explain">💡 "everyone was allowed to watch some recorded programmes" – xem chương trình đã ghi qua Internet.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What does Philippa say about the experiment?</span>
+            <ul class="options-list"><li>A. She was surprised at how much free time they had.</li><li>B. It wasn't as difficult to live without a TV as she had thought.</li><li>C. The children's schoolwork has improved.</li><li>D. The children now read more than her and her husband.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t14_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t14_19" class="answer-detail hidden"><span class="correct-answer">B. It wasn't as difficult to live without a TV as she had thought.</span><br><small>Dịch: B. Việc sống không có TV không khó như bà đã nghĩ.</small><br><span class="explain">💡 "We were all surprised at how easy it was."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. What might Philippa say about the TV?</span>
+            <ul class="options-list"><li>A. Parents should stop children watching TV in the morning.</li><li>B. It's best to watch TV when you have spare time.</li><li>C. Life doesn't come to an end without a TV.</li><li>D. Children find it too hard to live without TV.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t14_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t14_20" class="answer-detail hidden"><span class="correct-answer">C. Life doesn't come to an end without a TV.</span><br><small>Dịch: C. Cuộc sống không kết thúc khi không có TV.</small><br><span class="explain">💡 "life can carry on without one. It can even be fun!"</span></div>
+        </div>
+    </div>
+</article>
+
+<!-- TEST 15 -->
+<article class="glass-card test-item" data-keywords="test15 exercise fun fitness">
+    <div class="test-header"><span class="test-badge">Test 15</span><h2 class="test-title">Exercise can be fun!</h2></div>
+    <div class="passage-en">
+        Exercise has become a huge part of our world. There are gyms everywhere, but if you're not keen on them, there are hundreds of exercise videos to choose from. Exercise is good for you. It makes you feel better, look better and can help you live longer.<br><br>
+        But what happens if you are the kind of person who would do anything rather than spend five minutes on an exercise bike, including cleaning the house, visiting a boring relative or watching a terrible TV programme? <mark class="q16">If you are that kind of person, you need a plan!</mark><br><br>
+        First of all decide when you are going to exercise. <mark class="q18">Choose three times a week, like me.</mark> Write EXERCISE in your diary, on your calendar, on the wall if necessary! Then make sure you do it. Don't do anything else. I never make other arrangements.<br><br>
+        Next, vary what you do. <mark class="q17">I went to the same aerobics class for two years! No wonder I was bored! Now I use different machines at the gym, I often change my jogging route and I never do aerobics.</mark><br><br>
+        Make exercise fun and find an exercise you enjoy. Why not play a sport, or join a dance class? I recently started a modern dance class. It's great fun and I've met lots of new people, but <mark class="q19">as soon as I get bored I'll find something else!</mark>
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi15')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi15" class="passage-vi hidden">
+        Tập thể dục đã trở thành một phần quan trọng trong thế giới của chúng ta. Có phòng gym ở khắp mọi nơi, nhưng nếu bạn không thích chúng, có hàng trăm video tập thể dục để lựa chọn. Tập thể dục tốt cho bạn. Nó khiến bạn cảm thấy tốt hơn, trông đẹp hơn và có thể giúp bạn sống lâu hơn.<br><br>
+        Nhưng điều gì sẽ xảy ra nếu bạn là kiểu người thà làm bất cứ điều gì còn hơn là dành năm phút trên xe đạp tập thể dục, bao gồm cả việc dọn nhà, thăm một người họ hàng nhàm chán hoặc xem một chương trình TV dở tệ? Nếu bạn là kiểu người đó, bạn cần một kế hoạch!<br><br>
+        Trước hết, hãy quyết định khi nào bạn sẽ tập thể dục. Chọn ba lần một tuần, giống như tôi. Viết TẬP THỂ DỤC vào nhật ký, trên lịch, lên tường nếu cần thiết! Sau đó hãy đảm bảo bạn thực hiện nó. Đừng làm bất cứ điều gì khác. Tôi không bao giờ sắp xếp những việc khác.<br><br>
+        Tiếp theo, hãy thay đổi những gì bạn làm. Tôi đã tham gia cùng một lớp thể dục nhịp điệu trong hai năm! Thảo nào tôi đã chán! Bây giờ tôi sử dụng các máy khác nhau ở phòng gym, tôi thường xuyên thay đổi lộ trình chạy bộ và tôi không bao giờ tập thể dục nhịp điệu nữa.<br><br>
+        Hãy làm cho việc tập thể dục trở nên vui vẻ và tìm một bài tập mà bạn thích. Tại sao không chơi một môn thể thao, hoặc tham gia một lớp học khiêu vũ? Gần đây tôi đã bắt đầu một lớp học nhảy hiện đại. Nó rất vui và tôi đã gặp gỡ nhiều người mới, nhưng ngay khi tôi cảm thấy chán, tôi sẽ tìm một thứ khác!
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the writer's main aim in writing the text?</span>
+            <ul class="options-list"><li>A. to describe different ways of keeping fit</li><li>B. to persuade people about the benefits of exercise</li><li>C. to talk about the exercise classes she goes to</li><li>D. to encourage people to take exercise</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t15_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t15_16" class="answer-detail hidden"><span class="correct-answer">D. to encourage people to take exercise</span><br><small>Dịch: D. khuyến khích mọi người tập thể dục.</small><br><span class="explain">💡 Bài viết đưa ra lời khuyên và động lực để tập thể dục.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. What does the writer say about herself?</span>
+            <ul class="options-list"><li>A. She prefers to exercise at home.</li><li>B. She likes to do different kinds of exercise.</li><li>C. She isn't keen on joining classes.</li><li>D. She doesn't like watching TV.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t15_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t15_17" class="answer-detail hidden"><span class="correct-answer">B. She likes to do different kinds of exercise.</span><br><small>Dịch: B. Cô ấy thích thực hiện nhiều loại bài tập khác nhau.</small><br><span class="explain">💡 "Now I use different machines at the gym, I often change my jogging route."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. What does the reader learn about the writer's habits?</span>
+            <ul class="options-list"><li>A. She exercises three times a week.</li><li>B. She does aerobics regularly.</li><li>C. She often exercises with friends.</li><li>D. She runs the same route every day.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t15_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t15_18" class="answer-detail hidden"><span class="correct-answer">A. She exercises three times a week.</span><br><small>Dịch: A. Cô ấy tập thể dục ba lần một tuần.</small><br><span class="explain">💡 "Choose three times a week, like me."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. What does she say about her dance class?</span>
+            <ul class="options-list"><li>A. She sometimes finds it boring.</li><li>B. She thinks some people are unfriendly.</li><li>C. She may not do it forever.</li><li>D. She prefers doing sport.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t15_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t15_19" class="answer-detail hidden"><span class="correct-answer">C. She may not do it forever.</span><br><small>Dịch: C. Có thể cô ấy sẽ không tập nó mãi mãi.</small><br><span class="explain">💡 "as soon as I get bored I'll find something else!"</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. What would be another good title for the article?</span>
+            <ul class="options-list"><li>A. Exercise may be boring, but it's good for you.</li><li>B. Many people do too much exercise.</li><li>C. Regular exercise is best.</li><li>D. Exercising once a week is better than nothing.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t15_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t15_20" class="answer-detail hidden"><span class="correct-answer">A. Exercise may be boring, but it's good for you.</span><br><small>Dịch: A. Tập thể dục có thể nhàm chán, nhưng nó tốt cho bạn.</small><br><span class="explain">💡 Bài viết tập trung vào việc vượt qua sự nhàm chán khi tập thể dục.</span></div>
+        </div>
+    </div>
+</article>
+<!-- TEST 16 -->
+<article class="glass-card test-item" data-keywords="test16 samba brazil music reggae">
+    <div class="test-header"><span class="test-badge">Test 16</span><h2 class="test-title">Brazilian Samba</h2></div>
+    <div class="passage-en">
+        Samba is one of Brazil's most popular music and dance styles. In many ways, it is symbol of the country itself. In the words of one of modern samba's main artists, Seu Jorge: "Samba is our truth, our peculiarity … and our flag". When people today hear the word samba, they often think of the festival of Carnival and the city of Rio de Janeiro. <mark class="q16">But there are many different types of samba, and these styles differ throughout Brazil.</mark><br><br>
+        Today, one of the most popular types of samba comes from Bahia, a state in the eastern part of the country. It's called *samba reggae*. From the 16th to 18th centuries, over three million Africans were brought to Brazil to work as slaves. Today in Bahia, 80 percent of the population is black. <mark class="q19">Samba of this region of Brazil is heavily influenced by African rhythms.</mark> <mark class="q17">Modern samba reggae is a mix of Rio samba, African drumbeats, and Jamaican reggae. It's a bit slower than Rio samba,</mark> and it is usually performed in large groups – sometimes with over 200 drums playing at one time!<br><br>
+        <mark class="q18">Bahia's most famous drumming group is Olodum. Many say the group invented the samba reggae sound.</mark> But Olodum is not only a musical group. Its members also created local organizations to help young people and the poor. Every year, in the city of Salvador in Bahia, the lively sound of samba reggae fills the streets during Carnaval – one of the world's greatest parties.
+    </div>
+    <button class="toggle-btn" onclick="toggleVi('vi16')">📖 Ẩn/Hiện bản dịch tiếng Việt</button>
+    <div id="vi16" class="passage-vi hidden">
+        Samba là một trong những phong cách âm nhạc và khiêu vũ phổ biến nhất của Brazil. Xét theo nhiều khía cạnh, nó là biểu tượng của chính đất nước này. Theo lời của một trong những nghệ sĩ samba hiện đại chính, Seu Jorge: "Samba là sự thật của chúng tôi, nét đặc thù của chúng tôi … và lá cờ của chúng tôi". Khi mọi người ngày nay nghe đến từ samba, họ thường nghĩ đến lễ hội Carnival và thành phố Rio de Janeiro. Nhưng có rất nhiều loại samba khác nhau, và những phong cách này khác biệt trên khắp Brazil.<br><br>
+        Ngày nay, một trong những loại samba phổ biến nhất đến từ Bahia, một bang ở phía đông của đất nước. Nó được gọi là *samba reggae*. Từ thế kỷ 16 đến thế kỷ 18, hơn ba triệu người châu Phi đã được đưa đến Brazil để làm nô lệ. Ngày nay ở Bahia, 80 phần trăm dân số là người da đen. Samba của vùng này của Brazil chịu ảnh hưởng nặng nề từ nhịp điệu châu Phi. Samba reggae hiện đại là sự pha trộn giữa samba Rio, tiếng trống châu Phi và reggae Jamaica. Nó chậm hơn một chút so với samba Rio, và nó thường được biểu diễn trong các nhóm lớn – đôi khi với hơn 200 chiếc trống chơi cùng một lúc!<br><br>
+        Nhóm đánh trống nổi tiếng nhất của Bahia là Olodum. Nhiều người nói rằng nhóm đã phát minh ra âm thanh samba reggae. Nhưng Olodum không chỉ là một nhóm nhạc. Các thành viên của nó cũng đã tạo ra các tổ chức địa phương để giúp đỡ những người trẻ tuổi và người nghèo. Hàng năm, tại thành phố Salvador ở Bahia, âm thanh sôi động của samba reggae tràn ngập khắp các con phố trong lễ hội Carnaval – một trong những bữa tiệc lớn nhất thế giới.
+    </div>
+
+    <div class="questions-block">
+        <div class="q-item"><span class="q-text">16. What is the main idea of the reading?</span>
+            <ul class="options-list"><li>A. The Rio Carnival is the most important festival in Brazil.</li><li>B. Samba reggae is an important type of music in Brazil.</li><li>C. Rio samba is very popular all over the world.</li><li>D. Samba is a type of African music.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t16_16')">✅ Hiện đáp án & giải thích</button>
+            <div id="t16_16" class="answer-detail hidden"><span class="correct-answer">B. Samba reggae is an important type of music in Brazil.</span><br><small>Dịch: B. Samba reggae là một loại nhạc quan trọng ở Brazil.</small><br><span class="explain">💡 Bài đọc tập trung vào samba reggae ở Bahia.</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">17. Samba reggae</span>
+            <ul class="options-list"><li>A. is most popular in Rio de Janeiro</li><li>B. is faster and more energetic than Rio samba</li><li>C. is a mix of different kinds of music</li><li>D. started in Jamaica</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t16_17')">✅ Hiện đáp án & giải thích</button>
+            <div id="t16_17" class="answer-detail hidden"><span class="correct-answer">C. is a mix of different kinds of music</span><br><small>Dịch: C. là sự pha trộn của nhiều thể loại nhạc khác nhau.</small><br><span class="explain">💡 "Modern samba reggae is a mix of Rio samba, African drumbeats, and Jamaican reggae."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">18. Olodum is</span>
+            <ul class="options-list"><li>A. a samba reggae group</li><li>B. a musical instrument</li><li>C. a well-known samba dancer</li><li>D. a town in Bahia</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t16_18')">✅ Hiện đáp án & giải thích</button>
+            <div id="t16_18" class="answer-detail hidden"><span class="correct-answer">A. a samba reggae group</span><br><small>Dịch: A. một nhóm nhạc samba reggae.</small><br><span class="explain">💡 "Bahia's most famous drumming group is Olodum."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">19. In paragraph 2, what does the sentence 'Samba of this region of Brazil is heavily influenced by African rhythms.' mean?</span>
+            <ul class="options-list"><li>A. Samba is usually played by African musicians.</li><li>B. African music was important in creating Bahia samba.</li><li>C. Brazilian samba is very different from African music.</li><li>D. African music is increasingly popular in Bahia.</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t16_19')">✅ Hiện đáp án & giải thích</button>
+            <div id="t16_19" class="answer-detail hidden"><span class="correct-answer">B. African music was important in creating Bahia samba.</span><br><small>Dịch: B. Âm nhạc châu Phi đóng vai trò quan trọng trong việc tạo ra samba Bahia.</small><br><span class="explain">💡 "Samba of this region of Brazil is heavily influenced by African rhythms."</span></div>
+        </div>
+        <div class="q-item"><span class="q-text">20. In paragraph 2, we can refer the word 'It' to</span>
+            <ul class="options-list"><li>A. African music</li><li>B. Rio samba</li><li>C. Jamaican reggae</li><li>D. samba reggae</li></ul>
+            <button class="toggle-btn" onclick="toggleAnswer('t16_20')">✅ Hiện đáp án & giải thích</button>
+            <div id="t16_20" class="answer-detail hidden"><span class="correct-answer">D. samba reggae</span><br><small>Dịch: D. samba reggae.</small><br><span class="explain">💡 Câu trước đó nói về samba reggae, "It's" thay thế cho chính nó.</span></div>
+        </div>
+    </div>
+</article>
+
+    <div id="noResults" class="no-results hidden" style="text-align:center;padding:2rem;">❌ Không tìm thấy test phù hợp.</div>
 </div>
+
 <script>
+    // ========== TIỆN ÍCH CHUNG ==========
     function toggleVi(id) { document.getElementById(id).classList.toggle('hidden'); }
     function toggleAnswer(id) { document.getElementById(id).classList.toggle('hidden'); }
     function toggleTheme() {
@@ -1013,20 +1673,150 @@
         document.body.classList.add('light-mode');
         document.getElementById('themeToggle').textContent = '☀️ Light';
     }
-    document.getElementById('searchInput').addEventListener('input', function(e) {
-        const q = e.target.value.toLowerCase().trim();
-        const items = document.querySelectorAll('.test-item');
-        let found = false;
-        items.forEach(item => {
-            const kw = item.dataset.keywords || '';
-            const text = item.textContent?.toLowerCase() || '';
-            if (q === '' || kw.includes(q) || text.includes(q)) {
-                item.style.display = '';
-                found = true;
-            } else item.style.display = 'none';
-        });
-        document.getElementById('noResults').classList.toggle('hidden', found || q === '');
+
+	// ========== DROPDOWN CHỌN BÀI ==========
+const testSelect = document.getElementById('testSelect');
+const allArticles = document.querySelectorAll('.test-item');
+
+// 1. Tự động thêm data-testid nếu chưa có
+function ensureTestIds() {
+    allArticles.forEach(article => {
+        if (!article.dataset.testid) {
+            const kw = article.dataset.keywords || '';
+            const match = kw.match(/test\d+/i);
+            if (match) {
+                article.dataset.testid = match[0].toLowerCase();
+            } else {
+                const badge = article.querySelector('.test-badge');
+                if (badge) {
+                    const num = badge.textContent.match(/\d+/);
+                    if (num) article.dataset.testid = 'test' + num[0];
+                }
+            }
+        }
     });
+}
+
+// 2. Xây dựng dropdown
+function buildTestSelect() {
+    testSelect.innerHTML = '<option value="all">📚 Tất cả các bài</option>';
+    document.querySelectorAll('.test-item').forEach(article => {
+        const testId = article.dataset.testid;
+        if (!testId) return;
+        const header = article.querySelector('.test-title');
+        const titleText = header ? header.textContent.trim() : testId;
+        const option = document.createElement('option');
+        option.value = testId;
+        option.textContent = titleText + ' (' + testId.replace('test','Test ') + ')';
+        if (!testSelect.querySelector(`option[value="${testId}"]`)) {
+            testSelect.appendChild(option);
+        }
+    });
+}
+
+// 3. Lọc bài
+function filterTests() {
+    const selected = testSelect.value;
+    let visibleCount = 0;
+    document.querySelectorAll('.test-item').forEach(article => {
+        const testId = article.dataset.testid || '';
+        const show = (selected === 'all' || testId === selected);
+        article.style.display = show ? '' : 'none';
+        if (show) visibleCount++;
+    });
+    document.getElementById('noResults').classList.toggle('hidden', visibleCount > 0);
+}
+
+// 4. Khởi chạy
+ensureTestIds();
+buildTestSelect();
+testSelect.addEventListener('change', filterTests);
+
+// ========== TIỆN ÍCH CHUNG ==========
+function toggleVi(id) { document.getElementById(id).classList.toggle('hidden'); }
+function toggleAnswer(id) { document.getElementById(id).classList.toggle('hidden'); }
+function toggleTheme() {
+    document.body.classList.toggle('light-mode');
+    const btn = document.getElementById('themeToggle');
+    const isLight = document.body.classList.contains('light-mode');
+    btn.textContent = isLight ? '☀️ Light' : '🌙 Dark';
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+}
+if (localStorage.getItem('theme') === 'light') {
+    document.body.classList.add('light-mode');
+    document.getElementById('themeToggle').textContent = '☀️ Light';
+}
+
+// ========== THÊM RADIO VÀ NÚT KIỂM TRA CHO MỖI CÂU HỎI ==========
+function initQuestions() {
+    const qItems = document.querySelectorAll('.q-item');
+    qItems.forEach(qItem => {
+        const answerDetail = qItem.querySelector('.answer-detail');
+        if (!answerDetail) return;
+        const correctAnswerEl = answerDetail.querySelector('.correct-answer');
+        if (!correctAnswerEl) return;
+        const correctText = correctAnswerEl.textContent.trim();
+        const correctLetter = correctText.charAt(0).toUpperCase();
+
+        const optionsList = qItem.querySelector('.options-list');
+        if (!optionsList) return;
+        const items = optionsList.querySelectorAll('li');
+        items.forEach((li, index) => {
+            const letter = String.fromCharCode(65 + index);
+            const radio = document.createElement('input');
+            radio.type = 'radio';
+            radio.name = 'q_' + Math.random().toString(36).substr(2, 9);
+            radio.value = letter;
+            radio.style.marginRight = '8px';
+            li.prepend(radio);
+        });
+
+        let checkBtn = qItem.querySelector('.check-btn');
+        if (!checkBtn) {
+            checkBtn = document.createElement('button');
+            checkBtn.className = 'toggle-btn check-btn';
+            checkBtn.textContent = '✔️ Kiểm tra';
+            checkBtn.style.marginLeft = '10px';
+            const toggleBtn = qItem.querySelector('.toggle-btn');
+            if (toggleBtn) {
+                toggleBtn.after(checkBtn);
+            } else {
+                qItem.appendChild(checkBtn);
+            }
+        }
+
+        checkBtn.addEventListener('click', () => {
+            const selectedRadio = qItem.querySelector('input[type="radio"]:checked');
+            if (!selectedRadio) {
+                alert('Vui lòng chọn một đáp án.');
+                return;
+            }
+            const userAnswer = selectedRadio.value;
+            const isCorrect = (userAnswer === correctLetter);
+            let feedbackEl = qItem.querySelector('.feedback-msg');
+            if (!feedbackEl) {
+                feedbackEl = document.createElement('div');
+                feedbackEl.className = 'feedback-msg';
+                checkBtn.after(feedbackEl);
+            }
+            feedbackEl.textContent = isCorrect ? '✅ Chính xác!' : `❌ Sai. Đáp án đúng là ${correctLetter}.`;
+            feedbackEl.style.color = isCorrect ? 'var(--correct-text)' : 'var(--wrong-text)';
+            items.forEach((li, index) => {
+                const letter = String.fromCharCode(65 + index);
+                if (letter === userAnswer) {
+                    li.style.backgroundColor = isCorrect ? 'var(--correct-bg)' : 'var(--wrong-bg)';
+                } else if (letter === correctLetter && !isCorrect) {
+                    li.style.backgroundColor = 'var(--correct-bg)';
+                } else {
+                    li.style.backgroundColor = '';
+                }
+            });
+        });
+    });
+}
+
+window.addEventListener('DOMContentLoaded', initQuestions);
+
 </script>
 </body>
 </html>
